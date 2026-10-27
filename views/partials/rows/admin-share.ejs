@@ -1,0 +1,23 @@
+<%#
+  One live share link in the admin Shared links list, with View, Details and Revoke (inline confirm).
+  Rendered by partials/data-card.ejs for pages/admin/shares.ejs.
+  Locals: item: { id, owner, result, shared, clicks, lastOpened, status: { text, tone }, url }; pathTo (app locals).
+-%>
+<tr data-share-row>
+  <td><%= item.owner %></td>
+  <td class="capitalize"><%= item.result %></td>
+  <td><%= item.shared %></td>
+  <td><%= item.clicks %></td>
+  <td><%= item.lastOpened %></td>
+  <td><%- include('../pill', item.status) %></td>
+  <td>
+    <div class="flex flex-wrap items-center justify-end gap-1.5" data-confirm>
+      <%- include('../admin/share-view-link', { url: item.url }) %>
+      <a href="<%= pathTo.adminShare(item.id) %>" data-confirm-hide class="btn btn-quiet btn-sm">Details</a>
+      <%- include('../danger-confirm', {
+            icon: 'fa-solid fa-ban', label: 'Revoke', title: 'Revoke link',
+            action: pathTo.adminShare(item.id, 'revoke'), prompt: 'Revoke this link?',
+          }) %>
+    </div>
+  </td>
+</tr>

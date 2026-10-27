@@ -1,0 +1,16 @@
+<%#
+  A list row's View button and Delete button with the inline "Move to Trash?" confirm
+  (partials/danger-confirm.ejs). Included by the History and admin results rows (partials/rows/history.ejs and
+  partials/rows/admin-result.ejs).
+  Locals:
+    viewHref: the result page
+    deleteAction: POST URL that moves the result to Trash
+-%>
+<div class="flex flex-wrap items-center justify-end gap-1.5" data-confirm>
+  <a href="<%= viewHref %>" data-confirm-hide class="btn btn-primary btn-sm">
+    <%- include('icon', { name: 'fa-regular fa-eye' }) %> View
+  </a>
+  <%- include('danger-confirm', {
+        icon: 'fa-regular fa-trash-can', label: 'Delete', title: 'Move to Trash', action: deleteAction, prompt: 'Move to Trash?',
+      }) %>
+</div>

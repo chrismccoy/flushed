@@ -1,0 +1,33 @@
+<%#
+  Form for queueing a photo for background analysis (signed-in shell).
+  Rendered by GET /dashboard/analyze and by POST /dashboard/analyze on errors (routes/pages/dashboard.js).
+  The route passes modules: ['queue-upload'], so the shell loads public/js/queue-upload.js.
+  Locals:
+    title, csrfToken (chrome locals)
+    user (chrome local); isAdminUser: app.locals, admins don't spend credits
+    sampleTypes: app.locals, the sample types, e.g. ['urine', 'stool']
+    sampleType: sample type to preselect
+    maxMb: upload limit in MB; maxBytes: the same limit in bytes (the picker's own size check)
+    error: message shown above the form, or null
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+-%>
+<div class="card max-w-xl">
+  <div class="card-head">
+    <%- include('../partials/icon', { name: 'fa-solid fa-layer-group', extra: 'text-slate-400' }) %> Queue an analysis
+  </div>
+  <div class="card-body">
+    <p class="mb-4 text-sm text-slate-500">The photo is analyzed in the background. You can leave the job page and come back from your history.</p>
+    <%- include('../partials/notices') %>
+    <form id="queue-form" action="<%= paths.queue %>" method="post" enctype="multipart/form-data" novalidate>
+      <%- include('../partials/csrf-field') %>
+      <%- include('../partials/photo-picker', { sampleTypes, maxMb, maxBytes, selected: sampleType }) %>
+
+      <div class="flex flex-wrap items-center gap-3">
+        <button type="submit" id="queue-button" class="btn btn-primary">
+          <%- include('../partials/icon', { name: 'fa-solid fa-paper-plane' }) %> Queue analysis
+        </button>
+        <% if (!isAdminUser(user)) { %><span class="text-xs text-slate-500"><%= costNote %></span><% } %>
+      </div>
+    </form>
+  </div>
+</div>

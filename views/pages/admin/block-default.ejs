@@ -1,0 +1,14 @@
+<%#
+  Read-only view of the code default for a prompt or explanations block (signed-in shell).
+  Rendered by GET /admin/blocks/:block/default (routes/pages/admin/versions.js).
+  The <pre> content is HTML-escaped.
+  Locals:
+    title (chrome local)
+    block: block name, e.g. 'prompt_urine'
+    ref: code default reference, e.g. 'code:urine_color_v2'
+    text: default body (explanations are shown as pretty-printed JSON)
+    pathTo: app.locals (config/paths.js PATH_TO), for links and form actions
+-%>
+<p class="mb-4"><a href="<%= pathTo.block(block) %>" class="btn btn-primary btn-sm">History</a></p>
+<p class="help mb-3">Read-only. Set in code as <span class="font-mono"><%= ref %></span>.</p>
+<div class="card overflow-x-auto"><pre class="whitespace-pre-wrap p-4 text-xs leading-5" data-code-default><%= text %></pre></div>

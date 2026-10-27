@@ -1,0 +1,40 @@
+<%#
+  The explanations editor's fields: a textarea per sample type and category, the general note, and the fixed
+  disclaimer (read-only). Included by pages/admin/block-edit.ejs for the explanations block, which passes these
+  locals explicitly.
+  Locals:
+    explanations: [{ type, categories: [{ name, category }] }]
+    fields: textarea values by field name, including general_note
+    disclaimer: fixed disclaimer text
+-%>
+<%# Each <textarea> opening tag is followed by a newline on purpose: HTML drops one newline right after <textarea>, so a value that starts with a newline keeps it. %>
+<% explanations.forEach(function (group) { %>
+  <section class="card">
+    <div class="card-head"><h2 class="capitalize"><%= group.type %> explanations</h2></div>
+    <div class="card-body space-y-4">
+      <% group.categories.forEach(function (c) { %>
+        <div>
+          <label for="<%= c.name %>" class="field-label"><%= c.category %></label>
+          <textarea id="<%= c.name %>" name="<%= c.name %>" rows="4" class="field-input">
+<%= fields[c.name] %></textarea>
+        </div>
+      <% }); %>
+    </div>
+  </section>
+<% }); %>
+<section class="card">
+  <div class="card-head"><h2>General note</h2></div>
+  <div class="card-body">
+    <label for="general_note" class="field-label">General note</label>
+    <textarea id="general_note" name="general_note" rows="3" class="field-input">
+<%= fields.general_note %></textarea>
+    <p class="help">One item per line in the boxes above. Blank lines are dropped.</p>
+  </div>
+</section>
+<section class="card">
+  <div class="card-head"><h2>Fixed disclaimer</h2></div>
+  <div class="card-body">
+    <p class="text-sm text-slate-700" data-disclaimer><%= disclaimer %></p>
+    <p class="help">Set in code. Admins cannot edit it.</p>
+  </div>
+</section>

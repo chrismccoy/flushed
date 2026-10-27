@@ -1,0 +1,62 @@
+<%#
+  Analysis result card: swatch, label, description, tiles, reference color chart, limitations,
+  and explanations. The model and prompt version refs are stored but not shown.
+  Included by pages/history-detail.ejs, pages/job.ejs and pages/admin/result.ejs, and rendered on its
+  own by POST /analyze (routes/pages/front.js) for the front page. data-field attributes are test hooks.
+  Locals:
+    result: result view from domain/result-view.js (sample_type, label, swatch_class, tiles,
+            color_description, limiting_factors, explanations, chart, health, model_name, refs); `tiles`
+            ({ field, title, value, titleField? }) are the rated fields in card order; `health` (health
+            tips snapshot or null) adds the tips section after the explanations
+    swatchCaption: app.locals (routes/app-locals.js)
+-%>
+<%
+  const r = result;
+  const expl = r.explanations;
+%>
+<div class="space-y-5" data-result>
+  <div class="flex items-start gap-4">
+    <div class="swatch <%= r.swatch_class %>" data-field="swatch" role="img" aria-label="Category swatch"></div>
+    <div class="min-w-0">
+      <p class="kpi-label" data-field="sample"><%= r.sample_type %> · predicted category</p>
+      <h3 class="mt-1 break-words text-2xl font-bold capitalize text-slate-900" data-field="label"><%= r.label %></h3>
+      <p class="mt-2 text-sm leading-6 text-slate-600" data-field="color_description"><%= r.color_description %></p>
+      <p class="help"><%= locals.swatchCaption %></p>
+    </div>
+  </div>
+
+  <dl class="grid grid-cols-2 gap-3">
+    <% r.tiles.forEach(function (tile) { %>
+      <div class="rounded-xl bg-slate-50 p-3">
+        <dt class="text-xs text-slate-500"<% if (tile.titleField) { %> data-field="<%= tile.titleField %>"<% } %>><%= tile.title %></dt>
+        <dd class="mt-1 font-semibold capitalize text-slate-900" data-field="<%= tile.field %>"><%= humanize(tile.value) %></dd>
+      </div>
+    <% }); %>
+  </dl>
+
+  <%- include('reference-chart', { chart: r.chart }) %>
+
+  <div class="notice notice-warn" data-field="limits_wrap"<% if (!r.limiting_factors.length) { %> hidden<% } %>>
+    <%- include('icon', { name: 'fa-solid fa-triangle-exclamation' }) %>
+    <div>
+      <p class="font-semibold">Image limitations</p>
+      <ul class="mt-1 list-disc space-y-1 pl-5" data-field="limiting_factors">
+        <% r.limiting_factors.forEach(function (text) { %><li><%= text %></li><% }); %>
+      </ul>
+    </div>
+  </div>
+
+  <div class="notice notice-info mb-0" data-field="explanations_panel">
+    <%- include('icon', { name: 'fa-solid fa-circle-info' }) %>
+    <div>
+      <p class="font-semibold">Possible explanations — general information</p>
+      <ul class="mt-1 list-disc space-y-1 pl-5" data-field="explanation_items">
+        <% expl.items.forEach(function (text) { %><li><%= text %></li><% }); %>
+      </ul>
+      <p class="mt-2 text-xs" data-field="general_note"<% if (!expl.general_note) { %> hidden<% } %>><%= expl.general_note %></p>
+      <p class="mt-2 text-xs font-medium" data-field="disclaimer"><%= expl.disclaimer %></p>
+    </div>
+  </div>
+
+  <% if (r.health) { %><%- include('health-tips', { health: r.health }) %><% } %>
+</div>

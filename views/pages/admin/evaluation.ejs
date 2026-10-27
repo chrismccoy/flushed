@@ -1,0 +1,80 @@
+<%#
+  Evaluation metrics against human reference labels: summary, per-class table and confusion matrix (signed-in shell).
+  Rendered by GET /admin/evaluation (routes/pages/admin/evaluation.js).
+  Locals:
+    title (chrome local)
+    sampleType: selected sample type
+    sampleTypes: app.locals, the filter options
+    pair: selected prompt-version pair ('' for all)
+    pairs: [{ value, label }] prompt-version options
+    metrics: metrics from domain/evaluation.js (total_predictions, reference_labeled_count, accuracy, coverage,
+       inconclusive_rate, macro_f1_over_classes_with_defined_f1, per_class, confusion_matrix, note)
+    pct: app.locals (routes/format.js), formats a ratio as a percentage
+    classes: class names, in confusion matrix order
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+-%>
+<form method="get" action="<%= paths.admin.evaluation %>" class="filter-bar">
+  <%- include('../../partials/sample-select') %>
+  <label for="pair" class="field-label">Prompt versions</label>
+  <select id="pair" name="pair" class="field-input">
+    <option value="">All prompt versions</option>
+    <% pairs.forEach(function (p) { %>
+      <option value="<%= p.value %>"<%= p.value === pair ? ' selected' : '' %>><%= p.label %></option>
+    <% }); %>
+  </select>
+  <button type="submit" class="btn btn-primary btn-sm">Apply</button>
+</form>
+<div class="card mb-6">
+  <div class="card-head"><h2>Summary</h2></div>
+  <div class="card-body">
+    <dl class="grid grid-cols-2 gap-4 text-sm md:grid-cols-3">
+      <div><dt class="text-slate-500">Total predictions</dt><dd class="text-lg font-semibold"><%= metrics.total_predictions %></dd></div>
+      <div><dt class="text-slate-500">Labeled</dt><dd class="text-lg font-semibold"><%= metrics.reference_labeled_count %></dd></div>
+      <div><dt class="text-slate-500">Accuracy</dt><dd class="text-lg font-semibold"><%= pct(metrics.accuracy) %></dd></div>
+      <div><dt class="text-slate-500">Coverage</dt><dd class="text-lg font-semibold"><%= pct(metrics.coverage) %></dd></div>
+      <div><dt class="text-slate-500">Inconclusive rate</dt><dd class="text-lg font-semibold"><%= pct(metrics.inconclusive_rate) %></dd></div>
+      <div><dt class="text-slate-500">Macro F1</dt><dd class="text-lg font-semibold"><%= pct(metrics.macro_f1_over_classes_with_defined_f1) %></dd></div>
+    </dl>
+    <% if (!metrics.reference_labeled_count) { %>
+      <p class="mt-4 text-sm text-slate-500"><%= metrics.note %></p>
+    <% } %>
+  </div>
+</div>
+<div class="card mb-6">
+  <div class="card-head"><h2>Per class</h2></div>
+  <div class="overflow-x-auto">
+    <table class="data-table">
+      <thead><tr><th>Class</th><th>Precision</th><th>Recall</th><th>F1</th><th>Support</th></tr></thead>
+      <tbody>
+        <% metrics.per_class.forEach(function (c) { %>
+          <tr>
+            <td><%= categoryLabel(c.label) %></td>
+            <td><%= pct(c.precision) %></td>
+            <td><%= pct(c.recall) %></td>
+            <td><%= pct(c.f1) %></td>
+            <td><%= c.support %></td>
+          </tr>
+        <% }); %>
+      </tbody>
+    </table>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><h2>Confusion matrix</h2></div>
+  <div class="overflow-x-auto">
+    <table class="data-table" data-confusion>
+      <caption class="px-4 py-3 text-left text-xs text-slate-500">Rows are the human reference label; columns are the model's prediction.</caption>
+      <thead>
+        <tr><th scope="col">Reference \ Predicted</th><% classes.forEach(function (c) { %><th scope="col"><%= categoryLabel(c) %></th><% }); %></tr>
+      </thead>
+      <tbody>
+        <% classes.forEach(function (actual) { %>
+          <tr>
+            <th scope="row"><%= categoryLabel(actual) %></th>
+            <% classes.forEach(function (predicted) { %><td><%= metrics.confusion_matrix[actual][predicted] %></td><% }); %>
+          </tr>
+        <% }); %>
+      </tbody>
+    </table>
+  </div>
+</div>

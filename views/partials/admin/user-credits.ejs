@@ -1,0 +1,31 @@
+<%#
+  User page: grant or remove credits form.
+  Included by pages/admin/user.ejs.
+  Locals (passed explicitly by pages/admin/user.ejs): target, form ({ action, amount, note }), maxAmount,
+  maxNote. csrfToken (chrome local)
+  pathTo (app locals, config/paths.js PATH_TO): URL builders for links and form actions
+-%>
+<section class="card" data-widget="credits">
+  <div class="card-head"><h2>Credits</h2></div>
+  <div class="card-body">
+    <form action="<%= pathTo.adminUser(target.id, 'credits') %>" method="post">
+      <%- include('../csrf-field') %>
+      <div class="mb-3">
+        <label for="action" class="field-label">Action</label>
+        <select id="action" name="action" class="field-input">
+          <option value="grant"<%= form.action === 'grant' ? ' selected' : '' %>>Grant</option>
+          <option value="remove"<%= form.action === 'remove' ? ' selected' : '' %>>Remove</option>
+        </select>
+      </div>
+      <div class="mb-3">
+        <label for="amount" class="field-label">Amount</label>
+        <input id="amount" name="amount" type="number" min="1" max="<%= maxAmount %>" step="1" required value="<%= form.amount %>" class="field-input" />
+      </div>
+      <div class="mb-3">
+        <label for="note" class="field-label">Note (optional)</label>
+        <input id="note" name="note" type="text" maxlength="<%= maxNote %>" value="<%= form.note %>" class="field-input" />
+      </div>
+      <button type="submit" class="btn btn-primary btn-sm">Apply</button>
+    </form>
+  </div>
+</section>

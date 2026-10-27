@@ -1,0 +1,11 @@
+<%#
+  "Older results" link under a newest-first list (keyset paging, lib/paging.js). Renders nothing on
+  the last page. Included by pages/history.ejs, pages/trash.ejs and pages/admin/results.ejs.
+  Locals:
+    olderUrl: URL of the next older page, or null
+-%>
+<% if (locals.olderUrl) { %>
+  <nav class="mt-4 text-center" aria-label="Pages">
+    <a href="<%= olderUrl %>" class="btn btn-quiet">Older results</a>
+  </nav>
+<% } %>

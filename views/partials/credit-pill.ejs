@@ -1,0 +1,15 @@
+<%#
+  The signed-in user's credit pill: "Admin" for admins, otherwise the balance (amber when it is below the
+  cost of one analysis).
+  public/js/upload.js updates [data-balance-label] after an analysis; the admin pill carries data-admin-pill. Included by partials/topbar.ejs
+  and partials/public/header.ejs.
+  Locals: user, balance (chrome locals); isAdminUser, canAfford (app locals);
+    extra: optional extra classes for the balance pill
+-%>
+<% if (isAdminUser(user)) { %>
+  <span class="pill pill-green" data-admin-pill><%- include('icon', { name: 'fa-solid fa-shield-halved' }) %> Admin</span>
+<% } else { %>
+  <span class="pill<%= locals.extra ? ' ' + extra : '' %><%= canAfford(balance) ? '' : ' pill-amber' %>" title="Credits left" data-balance-pill>
+    <%- include('icon', { name: 'fa-solid fa-coins' }) %> <span data-balance-label><%= plural(balance, 'credit') %></span>
+  </span>
+<% } %>

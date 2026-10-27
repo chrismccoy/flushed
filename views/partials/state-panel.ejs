@@ -1,0 +1,23 @@
+<%#
+  Centred status panel for the public layout: a coloured icon mark, a heading, optional help text and
+  an optional link. Included by pages/error.ejs, pages/notfound.ejs, and pages/invite.ejs and
+  pages/reset.ejs (for an unusable link).
+  Locals:
+    tone: 'red' | 'amber' | 'slate' (the mark's colour, .state-<tone>)
+    icon: Font Awesome class string for the mark
+    heading: heading text
+    help: optional line under the heading
+    link: optional { href, label, icon } button under the text
+-%>
+<div class="panel text-center">
+  <div class="state-mark state-<%= tone %>">
+    <%- include('icon', { name: icon }) %>
+  </div>
+  <h1 class="text-[16px] font-semibold text-slate-900"><%= heading %></h1>
+  <% if (locals.help) { %><p class="help"><%= help %></p><% } %>
+  <% if (locals.link) { %>
+    <a href="<%= link.href %>" class="btn btn-quiet btn-sm mt-3.5">
+      <% if (link.icon) { %><%- include('icon', { name: link.icon }) %> <% } %><%= link.label %>
+    </a>
+  <% } %>
+</div>

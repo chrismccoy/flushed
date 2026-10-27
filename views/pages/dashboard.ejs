@@ -1,0 +1,78 @@
+<%#
+  Dashboard overview: credit balance, recent results and jobs in progress (signed-in shell).
+  Rendered by GET /dashboard (routes/pages/dashboard.js).
+  Locals:
+    title, user, balance (chrome locals)
+    isAdminUser: app.locals; admins see no credit count
+    recent: latest results [{ id, label, swatch_class, sample_type, when }]
+    recentShown: most recent results the route fetches (RECENT_RESULTS_SHOWN)
+    active: queued or running jobs [{ id, sampleType, status, when }]
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+    pathTo: app.locals (config/paths.js PATH_TO), for the ones with an id, block or token
+-%>
+<div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+  <%- include('../partials/kpi-card', {
+        widget: 'balance', label: 'Credits', icon: 'fa-solid fa-coins', tone: 'bg-brand-500/10 text-brand-600',
+        value: isAdminUser(user) ? 'Unlimited' : balance,
+        help: isAdminUser(user) ? "Admins don't spend credits" : costNote,
+      }) %>
+  <%- include('../partials/kpi-card', {
+        widget: 'results', label: 'Recent results', icon: 'fa-solid fa-clock-rotate-left', tone: 'bg-slate-100 text-slate-600',
+        value: recent.length, help: `latest ${recentShown} shown below`,
+      }) %>
+  <%- include('../partials/kpi-card', {
+        widget: 'active', label: 'In progress', icon: 'fa-solid fa-hourglass-half', tone: 'bg-amber-50 text-amber-500',
+        value: active.length, help: 'queued or running',
+      }) %>
+</div>
+
+<div class="mt-6 grid gap-6 lg:grid-cols-2">
+  <section data-widget="recent" class="card">
+    <div class="card-head">
+      <h2>Recent results</h2>
+      <a href="<%= paths.history %>" class="ml-auto text-xs text-brand-600 hover:underline">All results</a>
+    </div>
+    <div class="card-body">
+      <% if (recent.length) { %>
+        <ul class="divide-y divide-slate-100">
+          <% recent.forEach(function (item) { %>
+            <li class="flex items-center gap-3 py-2.5">
+              <span class="swatch <%= item.swatch_class %> h-8 w-8" aria-hidden="true"></span>
+              <div class="min-w-0 flex-1">
+                <p class="text-sm font-medium capitalize text-slate-900"><%= item.label %></p>
+                <p class="help"><span class="capitalize"><%= item.sample_type %></span> · <%= item.when %></p>
+              </div>
+              <a href="<%= pathTo.historyItem(item.id) %>" class="btn btn-primary btn-sm">View</a>
+            </li>
+          <% }); %>
+        </ul>
+      <% } else { %>
+        <%- include('../partials/empty-state', { icon: 'fa-solid fa-camera', text: 'No results yet.', link: { href: paths.queue, label: 'Queue an upload' } }) %>
+      <% } %>
+    </div>
+  </section>
+
+  <section data-widget="jobs" class="card">
+    <div class="card-head">
+      <h2>Jobs in progress</h2>
+      <a href="<%= paths.queue %>" class="ml-auto text-xs text-brand-600 hover:underline">Queue upload</a>
+    </div>
+    <div class="card-body">
+      <% if (active.length) { %>
+        <ul class="divide-y divide-slate-100">
+          <% active.forEach(function (job) { %>
+            <li class="flex items-center gap-3 py-2.5">
+              <div class="min-w-0 flex-1">
+                <p class="text-sm font-medium text-slate-900"><span class="capitalize"><%= job.sampleType %></span> · <%= job.status %></p>
+                <p class="help">Queued <%= job.when %></p>
+              </div>
+              <a href="<%= pathTo.job(job.id) %>" class="text-xs text-brand-600 hover:underline">Open</a>
+            </li>
+          <% }); %>
+        </ul>
+      <% } else { %>
+        <%- include('../partials/empty-state', { icon: 'fa-solid fa-layer-group', text: 'Nothing in progress.' }) %>
+      <% } %>
+    </div>
+  </section>
+</div>

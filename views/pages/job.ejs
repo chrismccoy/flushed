@@ -1,0 +1,43 @@
+<%#
+  Status of one queued analysis: waiting, finished result or failure (signed-in shell).
+  Rendered by GET /dashboard/jobs/:id (routes/pages/jobs.js); refreshes itself while waiting.
+  Locals:
+    title (chrome local); refreshSeconds sets the meta refresh in partials/head.ejs
+    job: { id, sample_type, status, error }
+    waiting: true while the job is queued or running
+    running: true while the job is running (not just queued)
+    done: true once the job has finished with a result (otherwise a finished job failed)
+    result: result view when the job is done, or null (result in Trash or deleted for good)
+    inTrash: true when the job's result is in the user's Trash
+    user (chrome local); isAdminUser: app.locals, hides the refund note for admins
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+    pathTo: app.locals (config/paths.js PATH_TO), for the ones with an id, block or token
+-%>
+<div class="card">
+  <div class="card-head">
+    <%- include('../partials/icon', { name: 'fa-solid fa-hashtag', extra: 'text-slate-400' }) %> Job <%= job.id %>
+    <span class="help ml-2 capitalize"><%= job.sample_type %></span>
+  </div>
+  <div class="card-body">
+    <% if (waiting) { %>
+      <div class="notice notice-info" role="status">
+        <%- include('../partials/icon', { name: 'fa-solid fa-hourglass-half' }) %>
+        <span>Processing… This page refreshes every <%= plural(refreshSeconds, 'second') %>.</span>
+      </div>
+      <p class="help"><%= running ? 'Analysis is running.' : 'Waiting in the queue.' %></p>
+    <% } else if (done) { %>
+      <% if (result) { %>
+        <%- include('../partials/result', { result }) %>
+        <p class="mt-4"><a href="<%= pathTo.historyItem(result.id) %>" class="text-sm text-brand-600 hover:underline">Open in history</a></p>
+      <% } else if (inTrash) { %>
+        <%- include('../partials/empty-state', { icon: 'fa-regular fa-trash-can', text: 'This result is in your Trash.', link: { href: paths.trash, label: 'Open Trash' } }) %>
+      <% } else { %>
+        <%- include('../partials/empty-state', { icon: 'fa-solid fa-trash', text: 'This result is no longer available.' }) %>
+      <% } %>
+    <% } else { %>
+      <%- include('../partials/notices', { notice: null, noticeLink: null, error: job.error }) %>
+      <% if (!isAdminUser(user)) { %><p class="text-sm text-slate-600">Your credit was refunded.</p><% } %>
+      <a href="<%= paths.queue %>" class="btn btn-quiet btn-sm mt-3">Try again</a>
+    <% } %>
+  </div>
+</div>

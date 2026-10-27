@@ -1,0 +1,21 @@
+<%#
+  Success and error notices, shown above a page's content or a form.
+  Included by the admin pages, the sign-in, invite, reset and account forms, History, Trash, the job page
+  and the queue upload page.
+  Locals (all optional):
+    notice: success message (green, role="status")
+    noticeLink: { href, label } link shown after the notice (e.g. "Open Trash")
+    error: error message (red, role="alert")
+-%>
+<% if (locals.notice) { %>
+  <div class="notice notice-ok" role="status">
+    <%- include('icon', { name: 'fa-solid fa-circle-check' }) %>
+    <span><%= notice %><% if (locals.noticeLink) { %> <a href="<%= noticeLink.href %>" class="font-medium underline"><%= noticeLink.label %></a><% } %></span>
+  </div>
+<% } %>
+<% if (locals.error) { %>
+  <div class="notice notice-error" role="alert">
+    <%- include('icon', { name: 'fa-solid fa-circle-exclamation' }) %>
+    <span><%= error %></span>
+  </div>
+<% } %>

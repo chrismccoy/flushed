@@ -1,0 +1,8 @@
+
+@tailwind base;
+
+[hidden] {
+  display: none !important;
+}
+
+@tailwind utilities;

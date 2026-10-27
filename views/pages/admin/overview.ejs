@@ -1,0 +1,49 @@
+<%#
+  Admin overview: user, queue and failed-job counts, credit totals and analyses by sample (signed-in shell).
+  Rendered by GET /admin (routes/pages/admin/overview.js).
+  Locals:
+    title (chrome local)
+    tiles: KPI tiles (Users, Queue depth, Failed jobs) for partials/kpi-card.ejs, from toKpiTiles
+    creditTiles: [{ label, value, icon, tone }] Granted, Removed, Spent and Refunded, from toCreditTiles
+    analysesByType: [{ sample_type, n }]
+-%>
+<div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+  <% tiles.forEach(function (t) { %>
+    <%- include('../../partials/kpi-card', t) %>
+  <% }); %>
+</div>
+<div class="mt-6 grid gap-6 lg:grid-cols-2">
+  <section class="card" data-widget="credits">
+    <div class="card-head"><h2>Credits</h2></div>
+    <div class="card-body">
+      <dl class="grid grid-cols-2 gap-3">
+        <% creditTiles.forEach(function (t) { %>
+          <div class="flex items-center gap-3 rounded-lg border border-slate-100 p-3" data-credit="<%= t.label %>">
+            <span class="grid h-9 w-9 shrink-0 place-items-center rounded-lg text-sm <%= t.tone %>"><%- include('../../partials/icon', { name: t.icon }) %></span>
+            <div class="min-w-0">
+              <dt class="kpi-label"><%= t.label %></dt>
+              <dd class="text-xl font-semibold text-slate-900"><%= t.value %></dd>
+            </div>
+          </div>
+        <% }); %>
+      </dl>
+    </div>
+  </section>
+  <section class="card" data-widget="analyses">
+    <div class="card-head"><h2>Analyses by sample</h2></div>
+    <div class="card-body">
+      <% if (analysesByType.length) { %>
+        <table class="data-table">
+          <thead><tr><th>Sample</th><th>Analyses</th></tr></thead>
+          <tbody>
+            <% analysesByType.forEach(function (row) { %>
+              <tr><td class="capitalize"><%= row.sample_type %></td><td><%= row.n %></td></tr>
+            <% }); %>
+          </tbody>
+        </table>
+      <% } else { %>
+        <%- include('../../partials/empty-state', { icon: 'fa-solid fa-camera', text: 'No analyses yet.' }) %>
+      <% } %>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,60 @@
+<%#
+  Version history of a block with diff and restore actions (signed-in shell).
+  Rendered by GET /admin/blocks/:block and after restore errors (routes/pages/admin/versions.js).
+  Locals:
+    title, csrfToken (chrome locals); notice, error (see partials/notices.ejs)
+    block: block name; label: its display name
+    backHref: the overview page to go back to (/admin/prompts or /admin/explanations)
+    rows: versions newest first, ending with the code default
+          [{ version, label, isCodeDefault, active, current, message, restoredFromLabel, author, when }]
+    pathTo: app.locals (config/paths.js PATH_TO), for links and form actions
+-%>
+<%- include('../../partials/notices') %>
+<p class="mb-4 flex flex-wrap gap-2">
+  <a href="<%= backHref %>" class="btn btn-primary btn-sm">Back</a>
+  <a href="<%= pathTo.block(block, 'edit') %>" class="btn btn-primary btn-sm">Edit</a>
+  <a href="<%= pathTo.block(block, 'default') %>" class="btn btn-primary btn-sm">View code default</a>
+</p>
+<div class="card">
+  <div class="overflow-x-auto">
+    <table class="data-table">
+      <thead><tr><th>Version</th><th>Message</th><th>Author</th><th>When</th><th></th></tr></thead>
+      <tbody>
+        <% rows.forEach(function (r) { %>
+          <tr data-version="<%= r.version %>" data-active="<%= r.active %>">
+            <td>
+              <%= r.label %>
+              <% if (r.active) { %><%- include('../../partials/pill', { text: 'Active', tone: 'green' }) %><% } %>
+              <% if (r.current) { %><%- include('../../partials/pill', { text: 'Latest', tone: 'neutral' }) %><% } %>
+            </td>
+            <td>
+              <%= r.message %>
+              <% if (r.restoredFromLabel) { %><span class="chip">restored from <%= r.restoredFromLabel %></span><% } %>
+            </td>
+            <td><%= r.author %></td>
+            <td><%= r.when %></td>
+            <td class="whitespace-nowrap">
+              <% if (!r.current) { %>
+                <a href="<%= pathTo.blockDiff(block, r.version, rows[0].version) %>" class="text-brand-600 hover:underline">Diff vs current</a>
+                <%- include('../../partials/post-button', {
+                      post: { action: pathTo.blockRestore(block, r.version), label: 'Restore', btn: 'btn-quiet btn-sm', formClass: 'ml-2 inline' },
+                    }) %>
+              <% } %>
+            </td>
+          </tr>
+        <% }); %>
+      </tbody>
+    </table>
+  </div>
+</div>
+<form action="<%= pathTo.block(block, 'diff') %>" method="get" class="filter-bar mt-4">
+  <label for="a" class="field-label mb-0">Compare</label>
+  <select id="a" name="a" class="field-input w-auto">
+    <% rows.forEach(function (r) { %><option value="<%= r.version %>"><%= r.label %></option><% }); %>
+  </select>
+  <label for="b" class="field-label mb-0">with</label>
+  <select id="b" name="b" class="field-input w-auto">
+    <% rows.forEach(function (r) { %><option value="<%= r.version %>"<%= r.current ? ' selected' : '' %>><%= r.label %></option><% }); %>
+  </select>
+  <button type="submit" class="btn btn-quiet btn-sm">Show diff</button>
+</form>

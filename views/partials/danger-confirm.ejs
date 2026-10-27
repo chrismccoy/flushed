@@ -1,0 +1,16 @@
+<%#
+  A danger button and its inline Yes/No confirm (partials/confirm-panel.ejs, public/js/inline-confirm.js).
+  Include it inside the [data-confirm] group whose other members hide while the confirm shows.
+  Included by partials/row-actions.ejs, pages/history-detail.ejs, pages/trash.ejs (and its heading action,
+  partials/head-actions/trash.ejs), pages/admin/share.ejs and partials/rows/admin-share.ejs.
+  Locals:
+    icon: Font Awesome class string for the button
+    label: button text
+    action: POST URL of the Yes button
+    prompt: confirm text, e.g. 'Delete forever?'
+    title: optional button tooltip
+-%>
+<button type="button" data-confirm-open<% if (locals.title) { %> title="<%= title %>"<% } %> class="btn btn-danger btn-sm">
+  <%- include('icon', { name: icon }) %> <%= label %>
+</button>
+<%- include('confirm-panel', { action, label: prompt }) %>

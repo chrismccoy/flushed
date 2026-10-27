@@ -1,0 +1,17 @@
+<%#
+  "Sample" label and urine/stool select for a filter bar. Included by pages/history.ejs,
+  pages/admin/results.ejs and pages/admin/evaluation.ejs.
+  Locals:
+    sampleTypes: the sample types to offer
+    sampleType: the selected one ('' or null for none)
+    allowAll: optional; true adds an "All" option (empty value) first
+    idPrefix: optional prefix for the select id (and its label's for=), so two copies on one page stay unique
+-%>
+<% const selectId = (locals.idPrefix || '') + 'sample_type'; %>
+<label for="<%= selectId %>" class="field-label">Sample</label>
+<select id="<%= selectId %>" name="sample_type" class="field-input">
+  <% if (locals.allowAll) { %><option value="">All</option><% } %>
+  <% sampleTypes.forEach(function (type) { %>
+    <option value="<%= type %>"<%= type === sampleType ? ' selected' : '' %>><%= type %></option>
+  <% }); %>
+</select>

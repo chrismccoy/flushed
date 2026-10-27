@@ -1,0 +1,14 @@
+<%#
+  The not-available page for /s/:token, used for every reason a link cannot be opened.
+  Rendered by GET /s/:token (routes/pages/share.js) with status 404. Gives no hint why.
+  Locals:
+    title: the unavailable message, shown as the heading
+    meta: generic page meta (see partials/head.ejs)
+    brand, paths (app locals): the site name and the front page path for the home link
+-%>
+    <%- include('../partials/state-panel', {
+          tone: 'slate',
+          icon: 'fa-solid fa-link-slash',
+          heading: title,
+          link: { href: paths.front, label: 'Go to ' + brand.name },
+        }) %>

@@ -1,0 +1,28 @@
+<%#
+  Admin view of one user: profile and actions, credit grant/remove form and credit ledger (signed-in shell).
+  Rendered by GET /admin/users/:id and by the user action POSTs on errors (routes/pages/admin/users.js).
+  Locals:
+    title, csrfToken (chrome locals); notice, error (see partials/notices.ejs); link (see partials/admin/link.ejs)
+    target: the user row
+    canResetLink, canEnable, canDisable, canDelete, canChangeRole, ownAccountNote: which account actions
+      partials/admin/user-profile.ejs shows (profileActions in routes/pages/admin/users.js)
+    targetBalance: the user's credits (not `balance`, the signed-in admin's chrome local)
+    ledger: [{ when, delta, reason, actor, note }]
+    joined: formatted creation time
+    form: { action ('grant' or 'remove'), amount, note } values to refill the credit form
+    maxAmount, maxNote: input limits
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+-%>
+<%- include('../../partials/notices') %>
+<%- include('../../partials/admin/link', { link }) %>
+<p class="mb-4"><a href="<%= paths.admin.users %>" class="text-sm text-brand-600 hover:underline">All users</a></p>
+<div class="grid gap-6 lg:grid-cols-2">
+  <%- include('../../partials/admin/user-profile', {
+        target, accountStatus, joined, targetBalance,
+        canResetLink, canEnable, canDisable, canDelete, canChangeRole, ownAccountNote,
+      }) %>
+
+  <%- include('../../partials/admin/user-credits', { target, form, maxAmount, maxNote }) %>
+</div>
+
+<%- include('../../partials/admin/user-ledger', { ledger }) %>

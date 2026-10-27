@@ -1,0 +1,16 @@
+<%#
+  One History row: sample, result label (with the Shared pill), date, and View and Delete.
+  Rendered by partials/data-card.ejs for pages/history.ejs.
+  Locals: item: { id, sample_type, label, swatch_class, when, shared }; pathTo (app locals).
+-%>
+<tr data-history-row>
+  <td class="capitalize"><%= item.sample_type %></td>
+  <td><%- include('../result-label', { item }) %></td>
+  <td><%= item.when %></td>
+  <td>
+    <%- include('../row-actions', {
+          viewHref: pathTo.historyItem(item.id),
+          deleteAction: pathTo.historyItem(item.id, 'delete'),
+        }) %>
+  </td>
+</tr>

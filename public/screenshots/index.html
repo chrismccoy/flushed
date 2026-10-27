@@ -1,0 +1,1355 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flushed — Screenshots</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="gallery.css" />
+</head>
+<body class="bg-bg text-text antialiased">
+
+  <header class="border-b border-slate-200 bg-white">
+    <div class="mx-auto flex max-w-6xl items-center gap-3 px-6 py-8">
+      <span class="grid h-11 w-11 flex-shrink-0 place-items-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-[17px] text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true" class="h-[19px] w-[19px]"><path d="M32 11C32 11 17 28.5 17 39a15 15 0 0 0 30 0C47 28.5 32 11 32 11Z" /></svg>
+      </span>
+      <div>
+        <h1 class="text-2xl font-semibold">Flushed</h1>
+        <p class="mt-0.5 text-sm text-muted">
+          Screenshots of every screen, desktop and phone, taken by <code>npm run screenshots</code> with sample data and a stub OpenAI.
+        </p>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto max-w-6xl px-6 py-10">
+
+    <section class="mb-12">
+      <h2 class="mb-1 text-lg font-semibold">Signing in</h2>
+      <p class="mb-5 text-sm text-muted">What someone sees before they have a session.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Sign in" data-text="Email and password. There is no public sign-up: accounts come from invite links.">
+          <a href="desktop/01-login.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/01-login.jpg" alt="Sign in" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">1</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Sign in</p>
+            <p class="mt-0.5 text-xs text-muted">Email and password. There is no public sign-up: accounts come from invite links.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Invite link" data-text="A one-time invite opens this form: name, email and password, then the new user is signed in.">
+          <a href="desktop/04-invite-register.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/04-invite-register.jpg" alt="Invite link" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">2</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Invite link</p>
+            <p class="mt-0.5 text-xs text-muted">A one-time invite opens this form: name, email and password, then the new user is signed in.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Reset link" data-text="An admin-issued one-time link that sets a new password and signs the user out everywhere.">
+          <a href="desktop/05-reset-password.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/05-reset-password.jpg" alt="Reset link" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">3</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Reset link</p>
+            <p class="mt-0.5 text-xs text-muted">An admin-issued one-time link that sets a new password and signs the user out everywhere.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Shared result" data-text="What anyone with a share link sees: the result card and nothing about the owner. No sign-in needed.">
+          <a href="desktop/36-share-public.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/36-share-public.jpg" alt="Shared result" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">4</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Shared result</p>
+            <p class="mt-0.5 text-xs text-muted">What anyone with a share link sees: the result card and nothing about the owner. No sign-in needed.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Link not available" data-text="The same page for a revoked link, a result in Trash, a disabled owner, sharing turned off or a made-up address.">
+          <a href="desktop/37-share-unavailable.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/37-share-unavailable.jpg" alt="Link not available" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">5</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Link not available</p>
+            <p class="mt-0.5 text-xs text-muted">The same page for a revoked link, a result in Trash, a disabled owner, sharing turned off or a made-up address.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="mb-12">
+      <h2 class="mb-1 text-lg font-semibold">Using the app</h2>
+      <p class="mb-5 text-sm text-muted">A regular user analyzing photos and keeping their history.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Not found" data-text="Unknown pages, and admin pages for anyone who is not an admin.">
+          <a href="desktop/06-not-found.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/06-not-found.jpg" alt="Not found" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">6</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Not found</p>
+            <p class="mt-0.5 text-xs text-muted">Unknown pages, and admin pages for anyone who is not an admin.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Analyze" data-text="Choose urine or stool, then drop, pick or photograph an image. Credits show in the header.">
+          <a href="desktop/07-analyze-empty.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/07-analyze-empty.jpg" alt="Analyze" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">7</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Analyze</p>
+            <p class="mt-0.5 text-xs text-muted">Choose urine or stool, then drop, pick or photograph an image. Credits show in the header.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Result on the same screen" data-text="Color category, swatch, confidence, image quality, intensity, clarity, the reference color chart with the category checked, limits and the disclaimer.">
+          <a href="desktop/08-analyze-result.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/08-analyze-result.jpg" alt="Result on the same screen" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">8</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Result on the same screen</p>
+            <p class="mt-0.5 text-xs text-muted">Color category, swatch, confidence, image quality, intensity, clarity, the reference color chart with the category checked, limits and the disclaimer.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Queue upload" data-text="The same picker on the dashboard; the analysis runs in the background.">
+          <a href="desktop/09-queue-upload.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/09-queue-upload.jpg" alt="Queue upload" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">9</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Queue upload</p>
+            <p class="mt-0.5 text-xs text-muted">The same picker on the dashboard; the analysis runs in the background.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Photo chosen" data-text="A preview of the chosen photo before it is queued.">
+          <a href="desktop/10-queue-upload-photo-chosen.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/10-queue-upload-photo-chosen.jpg" alt="Photo chosen" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">10</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Photo chosen</p>
+            <p class="mt-0.5 text-xs text-muted">A preview of the chosen photo before it is queued.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Job page" data-text="Refreshes itself while the job runs, then shows the result.">
+          <a href="desktop/11-job-done.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/11-job-done.jpg" alt="Job page" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">11</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Job page</p>
+            <p class="mt-0.5 text-xs text-muted">Refreshes itself while the job runs, then shows the result.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Dashboard" data-text="Credits, the five latest results and any jobs still running.">
+          <a href="desktop/12-dashboard.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/12-dashboard.jpg" alt="Dashboard" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">12</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Dashboard</p>
+            <p class="mt-0.5 text-xs text-muted">Credits, the five latest results and any jobs still running.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="History" data-text="Every result for this user, filterable by sample type; the trash button moves one to Trash.">
+          <a href="desktop/13-history.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/13-history.jpg" alt="History" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">13</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">History</p>
+            <p class="mt-0.5 text-xs text-muted">Every result for this user, filterable by sample type; the trash button moves one to Trash.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Result detail" data-text="One saved result with its reference color chart, the prompt versions that produced it, and a Move to Trash button.">
+          <a href="desktop/14-history-detail.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/14-history-detail.jpg" alt="Result detail" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">14</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Result detail</p>
+            <p class="mt-0.5 text-xs text-muted">One saved result with its reference color chart, the prompt versions that produced it, and a Move to Trash button.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Trash" data-text="Deleted results wait here for 30 days: restore one, delete it forever, or empty the whole Trash. The sidebar shows how many are inside.">
+          <a href="desktop/15-trash.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/15-trash.jpg" alt="Trash" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">15</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Trash</p>
+            <p class="mt-0.5 text-xs text-muted">Deleted results wait here for 30 days: restore one, delete it forever, or empty the whole Trash. The sidebar shows how many are inside.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Account" data-text="Change your own password.">
+          <a href="desktop/16-account.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/16-account.jpg" alt="Account" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">16</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Account</p>
+            <p class="mt-0.5 text-xs text-muted">Change your own password.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Share link" data-text="After Share: the link, a Copy button and Revoke. Anyone with the link can see the result until it is revoked.">
+          <a href="desktop/35-history-share-strip.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/35-history-share-strip.jpg" alt="Share link" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">17</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Share link</p>
+            <p class="mt-0.5 text-xs text-muted">After Share: the link, a Copy button and Revoke. Anyone with the link can see the result until it is revoked.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="mb-12">
+      <h2 class="mb-1 text-lg font-semibold">The admin</h2>
+      <p class="mb-5 text-sm text-muted">Users, credits, invites, prompts, settings and evaluation.</p>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Invite created" data-text="The one-time invite link is shown once, to copy and send by hand.">
+          <a href="desktop/02-admin-invite-created.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/02-admin-invite-created.jpg" alt="Invite created" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">18</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Invite created</p>
+            <p class="mt-0.5 text-xs text-muted">The one-time invite link is shown once, to copy and send by hand.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Reset link created" data-text="A one-time password reset link for a user, valid for 24 hours.">
+          <a href="desktop/03-admin-reset-link-created.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/03-admin-reset-link-created.jpg" alt="Reset link created" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">19</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Reset link created</p>
+            <p class="mt-0.5 text-xs text-muted">A one-time password reset link for a user, valid for 24 hours.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Review a result" data-text="Record the correct category and a note; this feeds the evaluation page.">
+          <a href="desktop/17-admin-result-review.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/17-admin-result-review.jpg" alt="Review a result" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">20</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Review a result</p>
+            <p class="mt-0.5 text-xs text-muted">Record the correct category and a note; this feeds the evaluation page.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Overview" data-text="Users, queue depth, failed jobs, credits granted and spent, analyses by sample type.">
+          <a href="desktop/18-admin-overview.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/18-admin-overview.jpg" alt="Overview" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">21</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Overview</p>
+            <p class="mt-0.5 text-xs text-muted">Users, queue depth, failed jobs, credits granted and spent, analyses by sample type.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Users" data-text="Everyone with an account, their role, status and credit balance.">
+          <a href="desktop/19-admin-users.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/19-admin-users.jpg" alt="Users" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">22</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Users</p>
+            <p class="mt-0.5 text-xs text-muted">Everyone with an account, their role, status and credit balance.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="User detail" data-text="Grant or remove credits with a note, see the ledger, issue a reset link, disable, change role.">
+          <a href="desktop/20-admin-user-detail.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/20-admin-user-detail.jpg" alt="User detail" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">23</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">User detail</p>
+            <p class="mt-0.5 text-xs text-muted">Grant or remove credits with a note, see the ledger, issue a reset link, disable, change role.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Delete a user" data-text="Deleting asks for confirmation first and removes all of that user’s data.">
+          <a href="desktop/21-admin-user-delete-confirm.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/21-admin-user-delete-confirm.jpg" alt="Delete a user" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">24</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Delete a user</p>
+            <p class="mt-0.5 text-xs text-muted">Deleting asks for confirmation first and removes all of that user’s data.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="The .env admin" data-text="The owner account is managed in .env, so it cannot be disabled, demoted or deleted here.">
+          <a href="desktop/22-admin-user-env-admin.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/22-admin-user-env-admin.jpg" alt="The .env admin" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">25</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">The .env admin</p>
+            <p class="mt-0.5 text-xs text-muted">The owner account is managed in .env, so it cannot be disabled, demoted or deleted here.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Invites" data-text="Create invites for users or admins; list them as pending, used, expired or revoked.">
+          <a href="desktop/23-admin-invites.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/23-admin-invites.jpg" alt="Invites" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">26</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Invites</p>
+            <p class="mt-0.5 text-xs text-muted">Create invites for users or admins; list them as pending, used, expired or revoked.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Prompts" data-text="The shared rules and the urine and stool prompts, with the version each one uses now.">
+          <a href="desktop/24-admin-prompts.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/24-admin-prompts.jpg" alt="Prompts" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">27</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Prompts</p>
+            <p class="mt-0.5 text-xs text-muted">The shared rules and the urine and stool prompts, with the version each one uses now.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Prompt history" data-text="Every saved version with its message and author; the active one is marked.">
+          <a href="desktop/25-admin-prompt-history.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/25-admin-prompt-history.jpg" alt="Prompt history" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">28</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Prompt history</p>
+            <p class="mt-0.5 text-xs text-muted">Every saved version with its message and author; the active one is marked.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Edit a prompt" data-text="Each save needs a message and becomes a new version, like a commit.">
+          <a href="desktop/26-admin-prompt-edit.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/26-admin-prompt-edit.jpg" alt="Edit a prompt" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">29</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Edit a prompt</p>
+            <p class="mt-0.5 text-xs text-muted">Each save needs a message and becomes a new version, like a commit.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Compare versions" data-text="A line diff between any two versions, including the code default.">
+          <a href="desktop/27-admin-prompt-compare.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/27-admin-prompt-compare.jpg" alt="Compare versions" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">30</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Compare versions</p>
+            <p class="mt-0.5 text-xs text-muted">A line diff between any two versions, including the code default.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Code default" data-text="The prompt as shipped in the code, read-only.">
+          <a href="desktop/28-admin-prompt-code-default.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/28-admin-prompt-code-default.jpg" alt="Code default" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">31</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Code default</p>
+            <p class="mt-0.5 text-xs text-muted">The prompt as shipped in the code, read-only.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Explanations" data-text="The educational notes shown with each color category.">
+          <a href="desktop/29-admin-explanations.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/29-admin-explanations.jpg" alt="Explanations" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">32</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Explanations</p>
+            <p class="mt-0.5 text-xs text-muted">The educational notes shown with each color category.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Edit explanations" data-text="One box per sample type and category, versioned like the prompts.">
+          <a href="desktop/30-admin-explanations-edit.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/30-admin-explanations-edit.jpg" alt="Edit explanations" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">33</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Edit explanations</p>
+            <p class="mt-0.5 text-xs text-muted">One box per sample type and category, versioned like the prompts.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Settings" data-text="Override switches, the model, an encrypted API key, and what is in effect right now.">
+          <a href="desktop/31-admin-settings.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/31-admin-settings.jpg" alt="Settings" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">34</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Settings</p>
+            <p class="mt-0.5 text-xs text-muted">Override switches, the model, an encrypted API key, and what is in effect right now.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Results" data-text="Every user’s results, filterable by sample type and user.">
+          <a href="desktop/32-admin-results.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/32-admin-results.jpg" alt="Results" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">35</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Results</p>
+            <p class="mt-0.5 text-xs text-muted">Every user’s results, filterable by sample type and user.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Evaluation" data-text="Accuracy, per-class precision, recall and F1, and a confusion matrix from reviewed results.">
+          <a href="desktop/33-admin-evaluation.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/33-admin-evaluation.jpg" alt="Evaluation" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">36</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Evaluation</p>
+            <p class="mt-0.5 text-xs text-muted">Accuracy, per-class precision, recall and F1, and a confusion matrix from reviewed results.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Admin account" data-text="The .env admin’s password is managed in .env, so the form is replaced by a note.">
+          <a href="desktop/34-admin-account.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/34-admin-account.jpg" alt="Admin account" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">37</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Admin account</p>
+            <p class="mt-0.5 text-xs text-muted">The .env admin’s password is managed in .env, so the form is replaced by a note.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Shared links" data-text="Every live link with its owner, clicks, last opened and status, plus View, Details and Revoke.">
+          <a href="desktop/38-admin-shares.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/38-admin-shares.jpg" alt="Shared links" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">38</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Shared links</p>
+            <p class="mt-0.5 text-xs text-muted">Every live link with its owner, clicks, last opened and status, plus View, Details and Revoke.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Share link details" data-text="One link with the last 100 views: time, full IP address and a shortened user-agent.">
+          <a href="desktop/39-admin-share-detail.jpg" target="_blank" rel="noopener" class="group relative block aspect-[16/10] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="desktop/39-admin-share-detail.jpg" alt="Share link details" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">39</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Share link details</p>
+            <p class="mt-0.5 text-xs text-muted">One link with the last 100 views: time, full IP address and a shortened user-agent.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="mb-12">
+      <h2 class="mb-1 text-lg font-semibold">On a phone</h2>
+      <p class="mb-5 text-sm text-muted">The same screens at phone size (Pixel 7).</p>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-6">
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Sign in" data-text="Email and password. There is no public sign-up: accounts come from invite links.">
+          <a href="mobile/01-login.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/01-login.jpg" alt="Sign in" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">40</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Sign in</p>
+            <p class="mt-0.5 text-xs text-muted">Email and password. There is no public sign-up: accounts come from invite links.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Invite created" data-text="The one-time invite link is shown once, to copy and send by hand.">
+          <a href="mobile/02-admin-invite-created.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/02-admin-invite-created.jpg" alt="Invite created" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">41</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Invite created</p>
+            <p class="mt-0.5 text-xs text-muted">The one-time invite link is shown once, to copy and send by hand.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Reset link created" data-text="A one-time password reset link for a user, valid for 24 hours.">
+          <a href="mobile/03-admin-reset-link-created.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/03-admin-reset-link-created.jpg" alt="Reset link created" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">42</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Reset link created</p>
+            <p class="mt-0.5 text-xs text-muted">A one-time password reset link for a user, valid for 24 hours.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Invite link" data-text="A one-time invite opens this form: name, email and password, then the new user is signed in.">
+          <a href="mobile/04-invite-register.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/04-invite-register.jpg" alt="Invite link" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">43</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Invite link</p>
+            <p class="mt-0.5 text-xs text-muted">A one-time invite opens this form: name, email and password, then the new user is signed in.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Reset link" data-text="An admin-issued one-time link that sets a new password and signs the user out everywhere.">
+          <a href="mobile/05-reset-password.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/05-reset-password.jpg" alt="Reset link" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">44</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Reset link</p>
+            <p class="mt-0.5 text-xs text-muted">An admin-issued one-time link that sets a new password and signs the user out everywhere.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Not found" data-text="Unknown pages, and admin pages for anyone who is not an admin.">
+          <a href="mobile/06-not-found.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/06-not-found.jpg" alt="Not found" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">45</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Not found</p>
+            <p class="mt-0.5 text-xs text-muted">Unknown pages, and admin pages for anyone who is not an admin.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Analyze" data-text="Choose urine or stool, then drop, pick or photograph an image. Credits show in the header.">
+          <a href="mobile/07-analyze-empty.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/07-analyze-empty.jpg" alt="Analyze" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">46</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Analyze</p>
+            <p class="mt-0.5 text-xs text-muted">Choose urine or stool, then drop, pick or photograph an image. Credits show in the header.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Result on the same screen" data-text="Color category, swatch, confidence, image quality, intensity, clarity, the reference color chart with the category checked, limits and the disclaimer.">
+          <a href="mobile/08-analyze-result.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/08-analyze-result.jpg" alt="Result on the same screen" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">47</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Result on the same screen</p>
+            <p class="mt-0.5 text-xs text-muted">Color category, swatch, confidence, image quality, intensity, clarity, the reference color chart with the category checked, limits and the disclaimer.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Queue upload" data-text="The same picker on the dashboard; the analysis runs in the background.">
+          <a href="mobile/09-queue-upload.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/09-queue-upload.jpg" alt="Queue upload" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">48</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Queue upload</p>
+            <p class="mt-0.5 text-xs text-muted">The same picker on the dashboard; the analysis runs in the background.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Photo chosen" data-text="A preview of the chosen photo before it is queued.">
+          <a href="mobile/10-queue-upload-photo-chosen.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/10-queue-upload-photo-chosen.jpg" alt="Photo chosen" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">49</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Photo chosen</p>
+            <p class="mt-0.5 text-xs text-muted">A preview of the chosen photo before it is queued.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Job page" data-text="Refreshes itself while the job runs, then shows the result.">
+          <a href="mobile/11-job-done.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/11-job-done.jpg" alt="Job page" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">50</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Job page</p>
+            <p class="mt-0.5 text-xs text-muted">Refreshes itself while the job runs, then shows the result.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Dashboard" data-text="Credits, the five latest results and any jobs still running.">
+          <a href="mobile/12-dashboard.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/12-dashboard.jpg" alt="Dashboard" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">51</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Dashboard</p>
+            <p class="mt-0.5 text-xs text-muted">Credits, the five latest results and any jobs still running.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="History" data-text="Every result for this user, filterable by sample type; the trash button moves one to Trash.">
+          <a href="mobile/13-history.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/13-history.jpg" alt="History" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">52</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">History</p>
+            <p class="mt-0.5 text-xs text-muted">Every result for this user, filterable by sample type; the trash button moves one to Trash.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Result detail" data-text="One saved result with its reference color chart, the prompt versions that produced it, and a Move to Trash button.">
+          <a href="mobile/14-history-detail.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/14-history-detail.jpg" alt="Result detail" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">53</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Result detail</p>
+            <p class="mt-0.5 text-xs text-muted">One saved result with its reference color chart, the prompt versions that produced it, and a Move to Trash button.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Trash" data-text="Deleted results wait here for 30 days: restore one, delete it forever, or empty the whole Trash. The sidebar shows how many are inside.">
+          <a href="mobile/15-trash.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/15-trash.jpg" alt="Trash" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">54</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Trash</p>
+            <p class="mt-0.5 text-xs text-muted">Deleted results wait here for 30 days: restore one, delete it forever, or empty the whole Trash. The sidebar shows how many are inside.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Account" data-text="Change your own password.">
+          <a href="mobile/16-account.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/16-account.jpg" alt="Account" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">55</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Account</p>
+            <p class="mt-0.5 text-xs text-muted">Change your own password.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Review a result" data-text="Record the correct category and a note; this feeds the evaluation page.">
+          <a href="mobile/17-admin-result-review.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/17-admin-result-review.jpg" alt="Review a result" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">56</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Review a result</p>
+            <p class="mt-0.5 text-xs text-muted">Record the correct category and a note; this feeds the evaluation page.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Overview" data-text="Users, queue depth, failed jobs, credits granted and spent, analyses by sample type.">
+          <a href="mobile/18-admin-overview.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/18-admin-overview.jpg" alt="Overview" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">57</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Overview</p>
+            <p class="mt-0.5 text-xs text-muted">Users, queue depth, failed jobs, credits granted and spent, analyses by sample type.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Users" data-text="Everyone with an account, their role, status and credit balance.">
+          <a href="mobile/19-admin-users.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/19-admin-users.jpg" alt="Users" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">58</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Users</p>
+            <p class="mt-0.5 text-xs text-muted">Everyone with an account, their role, status and credit balance.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="User detail" data-text="Grant or remove credits with a note, see the ledger, issue a reset link, disable, change role.">
+          <a href="mobile/20-admin-user-detail.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/20-admin-user-detail.jpg" alt="User detail" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">59</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">User detail</p>
+            <p class="mt-0.5 text-xs text-muted">Grant or remove credits with a note, see the ledger, issue a reset link, disable, change role.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Delete a user" data-text="Deleting asks for confirmation first and removes all of that user’s data.">
+          <a href="mobile/21-admin-user-delete-confirm.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/21-admin-user-delete-confirm.jpg" alt="Delete a user" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">60</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Delete a user</p>
+            <p class="mt-0.5 text-xs text-muted">Deleting asks for confirmation first and removes all of that user’s data.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="The .env admin" data-text="The owner account is managed in .env, so it cannot be disabled, demoted or deleted here.">
+          <a href="mobile/22-admin-user-env-admin.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/22-admin-user-env-admin.jpg" alt="The .env admin" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">61</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">The .env admin</p>
+            <p class="mt-0.5 text-xs text-muted">The owner account is managed in .env, so it cannot be disabled, demoted or deleted here.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Invites" data-text="Create invites for users or admins; list them as pending, used, expired or revoked.">
+          <a href="mobile/23-admin-invites.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/23-admin-invites.jpg" alt="Invites" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">62</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Invites</p>
+            <p class="mt-0.5 text-xs text-muted">Create invites for users or admins; list them as pending, used, expired or revoked.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Prompts" data-text="The shared rules and the urine and stool prompts, with the version each one uses now.">
+          <a href="mobile/24-admin-prompts.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/24-admin-prompts.jpg" alt="Prompts" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">63</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Prompts</p>
+            <p class="mt-0.5 text-xs text-muted">The shared rules and the urine and stool prompts, with the version each one uses now.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Prompt history" data-text="Every saved version with its message and author; the active one is marked.">
+          <a href="mobile/25-admin-prompt-history.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/25-admin-prompt-history.jpg" alt="Prompt history" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">64</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Prompt history</p>
+            <p class="mt-0.5 text-xs text-muted">Every saved version with its message and author; the active one is marked.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Edit a prompt" data-text="Each save needs a message and becomes a new version, like a commit.">
+          <a href="mobile/26-admin-prompt-edit.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/26-admin-prompt-edit.jpg" alt="Edit a prompt" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">65</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Edit a prompt</p>
+            <p class="mt-0.5 text-xs text-muted">Each save needs a message and becomes a new version, like a commit.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Compare versions" data-text="A line diff between any two versions, including the code default.">
+          <a href="mobile/27-admin-prompt-compare.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/27-admin-prompt-compare.jpg" alt="Compare versions" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">66</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Compare versions</p>
+            <p class="mt-0.5 text-xs text-muted">A line diff between any two versions, including the code default.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Code default" data-text="The prompt as shipped in the code, read-only.">
+          <a href="mobile/28-admin-prompt-code-default.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/28-admin-prompt-code-default.jpg" alt="Code default" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">67</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Code default</p>
+            <p class="mt-0.5 text-xs text-muted">The prompt as shipped in the code, read-only.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Explanations" data-text="The educational notes shown with each color category.">
+          <a href="mobile/29-admin-explanations.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/29-admin-explanations.jpg" alt="Explanations" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">68</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Explanations</p>
+            <p class="mt-0.5 text-xs text-muted">The educational notes shown with each color category.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Edit explanations" data-text="One box per sample type and category, versioned like the prompts.">
+          <a href="mobile/30-admin-explanations-edit.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/30-admin-explanations-edit.jpg" alt="Edit explanations" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">69</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Edit explanations</p>
+            <p class="mt-0.5 text-xs text-muted">One box per sample type and category, versioned like the prompts.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Settings" data-text="Override switches, the model, an encrypted API key, and what is in effect right now.">
+          <a href="mobile/31-admin-settings.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/31-admin-settings.jpg" alt="Settings" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">70</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Settings</p>
+            <p class="mt-0.5 text-xs text-muted">Override switches, the model, an encrypted API key, and what is in effect right now.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Results" data-text="Every user’s results, filterable by sample type and user.">
+          <a href="mobile/32-admin-results.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/32-admin-results.jpg" alt="Results" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">71</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Results</p>
+            <p class="mt-0.5 text-xs text-muted">Every user’s results, filterable by sample type and user.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Evaluation" data-text="Accuracy, per-class precision, recall and F1, and a confusion matrix from reviewed results.">
+          <a href="mobile/33-admin-evaluation.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/33-admin-evaluation.jpg" alt="Evaluation" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">72</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Evaluation</p>
+            <p class="mt-0.5 text-xs text-muted">Accuracy, per-class precision, recall and F1, and a confusion matrix from reviewed results.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Admin account" data-text="The .env admin’s password is managed in .env, so the form is replaced by a note.">
+          <a href="mobile/34-admin-account.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/34-admin-account.jpg" alt="Admin account" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">73</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Admin account</p>
+            <p class="mt-0.5 text-xs text-muted">The .env admin’s password is managed in .env, so the form is replaced by a note.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Share link" data-text="After Share: the link, a Copy button and Revoke. Anyone with the link can see the result until it is revoked.">
+          <a href="mobile/35-history-share-strip.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/35-history-share-strip.jpg" alt="Share link" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">74</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Share link</p>
+            <p class="mt-0.5 text-xs text-muted">After Share: the link, a Copy button and Revoke. Anyone with the link can see the result until it is revoked.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Shared result" data-text="What anyone with a share link sees: the result card and nothing about the owner. No sign-in needed.">
+          <a href="mobile/36-share-public.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/36-share-public.jpg" alt="Shared result" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">75</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Shared result</p>
+            <p class="mt-0.5 text-xs text-muted">What anyone with a share link sees: the result card and nothing about the owner. No sign-in needed.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Link not available" data-text="The same page for a revoked link, a result in Trash, a disabled owner, sharing turned off or a made-up address.">
+          <a href="mobile/37-share-unavailable.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/37-share-unavailable.jpg" alt="Link not available" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">76</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Link not available</p>
+            <p class="mt-0.5 text-xs text-muted">The same page for a revoked link, a result in Trash, a disabled owner, sharing turned off or a made-up address.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Shared links" data-text="Every live link with its owner, clicks, last opened and status, plus View, Details and Revoke.">
+          <a href="mobile/38-admin-shares.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/38-admin-shares.jpg" alt="Shared links" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">77</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Shared links</p>
+            <p class="mt-0.5 text-xs text-muted">Every live link with its owner, clicks, last opened and status, plus View, Details and Revoke.</p>
+          </figcaption>
+        </figure>
+        <figure class="shot group overflow-hidden rounded-[14px] border border-[rgba(0,0,0,0.07)] bg-white shadow-bento-sm transition-[transform,box-shadow] duration-200 hover:-translate-y-[3px] hover:shadow-bento-md" data-shot data-title="Share link details" data-text="One link with the last 100 views: time, full IP address and a shortened user-agent.">
+          <a href="mobile/39-admin-share-detail.jpg" target="_blank" rel="noopener" class="group relative block aspect-[9/16] overflow-hidden rounded-t-[14px] border-b border-slate-200 bg-black/[0.06]">
+            <img src="mobile/39-admin-share-detail.jpg" alt="Share link details" loading="lazy"
+              class="h-full w-full object-cover object-top transition-transform duration-500 group-hover:scale-105" />
+            <span class="pointer-events-none absolute left-2 top-[6px] rounded-pill bg-white/90 px-[7px] py-[2px] text-[11px] font-extrabold text-text backdrop-blur">78</span>
+            <span class="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/[0.35] opacity-0 transition-opacity duration-200 group-hover:opacity-100">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full bg-white/[0.95] backdrop-blur shadow-[0_4px_16px_rgba(0,0,0,0.2)]">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4 text-accent"><circle cx="11" cy="11" r="7" /><path d="M20 20l-4.35-4.35M11 8v6M8 11h6" /></svg>
+              </span>
+            </span>
+          </a>
+          <figcaption class="px-4 py-3">
+            <p class="text-sm font-medium">Share link details</p>
+            <p class="mt-0.5 text-xs text-muted">One link with the last 100 views: time, full IP address and a shortened user-agent.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="mt-8 border-t border-slate-200 bg-white">
+    <div class="mx-auto max-w-6xl px-6 py-6 text-xs text-muted">
+      Captured 2026-10-28. Results come from a stub, not the real OpenAI API.
+    </div>
+  </footer>
+
+  <div id="lightbox" hidden
+    class="fixed inset-0 z-[999] flex flex-col items-center justify-center gap-2 bg-black/[0.92] p-2 backdrop-blur"
+    role="dialog" aria-modal="true" aria-label="Screenshot">
+
+    <div class="flex w-full max-w-[1000px] flex-shrink-0 items-center justify-between">
+      <div class="flex items-center gap-[10px]">
+        <span id="lb-counter" class="text-sm font-bold text-white"></span>
+        <span id="lb-title" class="text-xs text-white/50"></span>
+      </div>
+      <div class="flex items-center gap-2">
+        <a id="lb-save" download href="#" class="flex items-center gap-[5px] rounded-[10px] border border-white/[0.12] bg-white/[0.08] px-3 py-[6px] text-xs text-white/60 transition-colors hover:bg-white/[0.15] hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-[13px] w-[13px]"><path d="M12 3v12M7 12l5 5 5-5M5 21h14" /></svg> Save
+        </a>
+        <button type="button" id="lb-close" aria-label="Close" class="flex h-9 w-9 items-center justify-center rounded-[10px] border border-white/[0.12] bg-white/[0.08] text-base text-white/60 transition-all hover:bg-white/[0.15] hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="flex w-full max-w-[1000px] flex-1 items-center justify-center gap-4 overflow-hidden">
+      <button type="button" id="lb-prev" aria-label="Previous image" class="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-white/10 text-[18px] text-white backdrop-blur transition-all hover:border-white/30 hover:bg-white/20 max-[600px]:h-9 max-[600px]:w-9 max-[600px]:text-sm">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-[18px] w-[18px]"><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+      <div class="flex max-h-[65vh] flex-1 items-center justify-center overflow-hidden">
+        <img id="lb-image" src="" alt=""
+          class="max-h-[65vh] max-w-full rounded-2xl border border-white/[0.08] object-contain shadow-[0_20px_60px_rgba(0,0,0,0.6)] transition-opacity max-[600px]:max-h-[55vh]" />
+      </div>
+      <button type="button" id="lb-next" aria-label="Next image" class="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-white/10 text-[18px] text-white backdrop-blur transition-all hover:border-white/30 hover:bg-white/20 max-[600px]:h-9 max-[600px]:w-9 max-[600px]:text-sm">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-[18px] w-[18px]"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
+    </div>
+
+    <p id="lb-caption" class="max-w-[600px] text-center text-[13px] text-white/70"></p>
+    <p class="text-center text-[11px] text-white/30 max-[600px]:hidden">
+      ← → to move &nbsp;·&nbsp; Esc to close
+    </p>
+    <div id="lb-strip"
+      class="flex max-w-[1000px] gap-2 overflow-x-auto py-1 [scrollbar-color:rgba(255,255,255,0.2)_transparent] [scrollbar-width:thin] [&::-webkit-scrollbar-thumb]:rounded-[2px] [&::-webkit-scrollbar-thumb]:bg-white/20 [&::-webkit-scrollbar]:h-1 max-[600px]:hidden"></div>
+  </div>
+
+  <script src="gallery.js"></script>
+
+</body>
+</html>

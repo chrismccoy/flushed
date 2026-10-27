@@ -1,0 +1,52 @@
+<%#
+  Sample-type toggle, drop zone, preview and client-side error box for choosing a photo.
+  Included by pages/front.ejs and pages/dashboard-analyze.ejs inside their upload forms;
+  public/js/photo-picker.js wires it up (file picking, drag and drop, preview, client-side type and size checks),
+  finding its parts by data-picker-* attributes inside the [data-photo-picker] root (ids are for labels and tests).
+  The ids (drop-zone, image-input, preview-wrap, preview, file-name, upload-error) and the label's
+  for="image-input" are fixed unless idPrefix is given: a page with two pickers passes a different idPrefix
+  to each (the script does not use the ids).
+  The hidden sample_type input and the image file input are submitted with the surrounding form.
+  Locals:
+    sampleTypes: array of sample types shown as toggle buttons
+    maxMb: upload limit in MB, shown in the help text and the too-large message
+    maxBytes: upload limit in bytes (config.maxUploadBytes), put on the root as data-max-bytes for the size check
+    selected: optional sample type pressed first; defaults to the first of sampleTypes
+    idPrefix: optional prefix for every id above (and the label's for=)
+    sampleDisplay: app.locals (routes/app-locals.js), for each toggle icon
+    uploadMessages: app.locals (domain/upload-copy.js): the accepted types (for accept= and the help text) and
+      the type, size and no-photo copy the server uses, put on the root as data-accept-types,
+      data-unsupported-message, data-too-large-message and data-no-photo-message for the scripts
+-%>
+<% const pressed = locals.selected || sampleTypes[0]; %>
+<% const idp = locals.idPrefix || ''; %>
+<div data-photo-picker data-max-bytes="<%= maxBytes %>" data-accept-types="<%= uploadMessages.accept %>" data-unsupported-message="<%= uploadMessages.unsupported %>" data-too-large-message="<%= uploadMessages.tooLarge(maxMb) %>" data-no-photo-message="<%= uploadMessages.noPhoto %>">
+<fieldset class="mb-4">
+  <legend class="field-label">What is in the photo?</legend>
+  <input type="hidden" name="sample_type" value="<%= pressed %>" data-sample-input />
+  <div class="grid grid-cols-2 gap-2" role="group">
+    <% sampleTypes.forEach(function (type) { %>
+      <button type="button" class="btn btn-toggle" data-sample-type="<%= type %>" aria-pressed="<%= type === pressed ? 'true' : 'false' %>">
+        <%- include('icon', { name: sampleDisplay[type].icon }) %> <span class="capitalize"><%= type %></span>
+      </button>
+    <% }); %>
+  </div>
+</fieldset>
+
+<label id="<%= idp %>drop-zone" data-picker-drop for="<%= idp %>image-input" class="mb-4 flex cursor-pointer flex-col items-center justify-center rounded-xl border-2 border-dashed border-slate-300 bg-slate-50 px-4 py-8 text-center hover:bg-slate-100">
+  <%- include('icon', { name: 'fa-solid fa-cloud-arrow-up', extra: 'text-3xl text-slate-300' }) %>
+  <span class="mt-2 text-sm font-medium text-slate-700">Drop a photo here, or choose one</span>
+  <span class="help">On a phone this opens the camera or your photos. <%= uploadMessages.typesText %>, up to <%= maxMb %> MB.</span>
+  <input id="<%= idp %>image-input" data-picker-input name="image" type="file" accept="<%= uploadMessages.accept %>" class="sr-only" />
+</label>
+
+<div id="<%= idp %>preview-wrap" data-picker-preview-wrap class="mb-4" hidden>
+  <img id="<%= idp %>preview" data-picker-preview alt="Preview of the chosen photo" class="max-h-72 w-full rounded-lg border border-slate-200 object-contain" />
+  <p id="<%= idp %>file-name" data-picker-name class="help break-all"></p>
+</div>
+
+<div id="<%= idp %>upload-error" data-picker-error class="notice notice-error" role="alert" hidden>
+  <%- include('icon', { name: 'fa-solid fa-circle-exclamation' }) %>
+  <span data-error-text></span>
+</div>
+</div>

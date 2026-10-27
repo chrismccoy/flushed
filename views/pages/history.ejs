@@ -1,0 +1,27 @@
+<%#
+  History list of the user's saved results with a sample filter and "Older results" paging (signed-in shell).
+  Rendered by GET /dashboard/history (routes/pages/history.js).
+  Locals:
+    title (chrome local)
+    rows: result views with an extra `when` and `shared` (has a live share link, shows the "Shared" pill)
+      [{ id, sample_type, label, swatch_class, when, shared }]
+    sampleType: active filter ('' for all)
+    sampleTypes: app.locals, the filter options
+    olderUrl: URL of the next older page, or null
+    notice: message such as "Moved to Trash.", or null
+    noticeLink: optional { href, label } shown after the notice (the Trash), or null
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+    pathTo: app.locals (config/paths.js PATH_TO), for the ones with an id, block or token
+-%>
+<%- include('../partials/notices') %>
+<form method="get" action="<%= paths.history %>" class="filter-bar">
+  <%- include('../partials/sample-select', { allowAll: true }) %>
+  <button type="submit" class="btn btn-quiet btn-sm">Filter</button>
+</form>
+<%- include('../partials/data-card', {
+      card: {
+        rows, columns: ['Sample', 'Result', 'Date', ''], row: 'rows/history',
+        empty: { icon: 'fa-solid fa-clock-rotate-left', text: 'No results yet.', link: { href: paths.queue, label: 'Queue an upload' } },
+      },
+    }) %>
+<%- include('../partials/pager') %>

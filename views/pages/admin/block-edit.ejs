@@ -1,0 +1,34 @@
+<%#
+  Editor for a prompt (one textarea) or the explanations (a textarea per category plus a general note), with a commit message (signed-in shell).
+  Rendered by GET /admin/blocks/:block/edit and by POST /admin/blocks/:block on validation errors
+  (routes/pages/admin/versions.js).
+  Locals:
+    maxMessage: longest commit message accepted
+    title, csrfToken (chrome locals); notice, error (see partials/notices.ejs)
+    block: block name
+    label: block label
+    isPrompt: true for prompts (partials/admin/prompt-fields.ejs), false for the explanations block
+      (partials/admin/explanation-fields.ejs)
+    fixedCopy, body: prompt editor locals (prompts)
+    explanations, fields, disclaimer: explanations editor locals (explanations block)
+    message: commit message value
+    pathTo: app.locals (config/paths.js PATH_TO), for links and form actions
+-%>
+<%- include('../../partials/notices') %>
+<p class="mb-4"><a href="<%= pathTo.block(block) %>" class="btn btn-primary btn-sm">History</a></p>
+<form action="<%= pathTo.block(block) %>" method="post" class="space-y-6">
+  <%- include('../../partials/csrf-field') %>
+  <% if (isPrompt) { %>
+    <%- include('../../partials/admin/prompt-fields', { label, fixedCopy, body }) %>
+  <% } else { %>
+    <%- include('../../partials/admin/explanation-fields', { explanations, fields, disclaimer }) %>
+  <% } %>
+  <section class="card">
+    <div class="card-body">
+      <label for="message" class="field-label">Commit message</label>
+      <input id="message" name="message" type="text" maxlength="<%= maxMessage %>" required value="<%= message %>" class="field-input" />
+      <p class="help">Describe what changed, up to <%= maxMessage %> characters.</p>
+      <button type="submit" class="btn btn-primary mt-4">Save new version</button>
+    </div>
+  </section>
+</form>

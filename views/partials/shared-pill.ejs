@@ -1,0 +1,6 @@
+<%#
+  Green "Shared" pill for a result with a live public share link; `data-shared-pill` is its test hook.
+  Included by partials/result-label.ejs (History and Trash rows) and pages/history-detail.ejs.
+  Locals: extra: optional extra CSS classes (e.g. spacing).
+-%>
+<span class="pill pill-green<%= locals.extra ? ' ' + locals.extra : '' %>" data-shared-pill>Shared</span>

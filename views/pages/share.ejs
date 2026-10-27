@@ -1,0 +1,13 @@
+<%#
+  The public shared result: heading, a "<Sample> · analyzed <date>" line and the result card, in the public
+  shell. Rendered by GET /s/:token (routes/pages/share.js). Shows nothing about the owner.
+  Locals:
+    title, meta: page chrome (meta carries the generic title and Open Graph title)
+    result: result view of the analysis (see partials/result.ejs)
+    when: formatted creation time
+-%>
+    <div class="panel panel-wide">
+      <h1 class="text-[16px] font-semibold text-slate-900">Shared result</h1>
+      <p class="help mb-4"><span class="capitalize"><%= result.sample_type %></span> · analyzed <%= when %></p>
+      <%- include('../partials/result', { result }) %>
+    </div>

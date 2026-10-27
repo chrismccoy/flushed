@@ -1,0 +1,20 @@
+<%#
+  Line diff between two versions of a block (signed-in shell).
+  Rendered by GET /admin/blocks/:block/diff (routes/pages/admin/versions.js).
+  Locals:
+    aLabel, bLabel: display names of the two versions
+    title (chrome local)
+    block: block name
+    a, b: compared version numbers (0 means the code default)
+    identical: true when there are no differences
+    diffLines: [{ kind: 'added' | 'removed' | 'same', prefix: '+ ' | '- ' | '  ', text }] lines to print; the
+      kind picks the line colours below
+    pathTo: app.locals (config/paths.js PATH_TO), for links and form actions
+-%>
+<% const diffClass = { added: 'bg-green-50 text-green-800', removed: 'bg-red-50 text-red-800', same: 'text-slate-600' }; -%>
+<p class="mb-4"><a href="<%= pathTo.block(block) %>" class="btn btn-primary btn-sm">History</a></p>
+<p class="help mb-3">Comparing <%= aLabel %> (red, removed) with <%= bLabel %> (green, added).</p>
+<% if (identical) { %><p class="card-empty">No differences.</p><% } %>
+<div class="card overflow-x-auto">
+  <pre class="p-0 text-xs leading-5"><% diffLines.forEach(function (line) { %><span class="diff-<%= line.kind %> block px-3 whitespace-pre-wrap <%= diffClass[line.kind] %>"><%= line.prefix %><%= line.text %></span><% }); %></pre>
+</div>

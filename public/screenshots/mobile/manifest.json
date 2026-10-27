@@ -1,0 +1,239 @@
+{
+  "project": "mobile",
+  "shots": [
+    {
+      "file": "01-login.jpg",
+      "section": "public",
+      "title": "Sign in",
+      "text": "Email and password. There is no public sign-up: accounts come from invite links."
+    },
+    {
+      "file": "02-admin-invite-created.jpg",
+      "section": "admin",
+      "title": "Invite created",
+      "text": "The one-time invite link is shown once, to copy and send by hand."
+    },
+    {
+      "file": "03-admin-reset-link-created.jpg",
+      "section": "admin",
+      "title": "Reset link created",
+      "text": "A one-time password reset link for a user, valid for 24 hours."
+    },
+    {
+      "file": "04-invite-register.jpg",
+      "section": "public",
+      "title": "Invite link",
+      "text": "A one-time invite opens this form: name, email and password, then the new user is signed in."
+    },
+    {
+      "file": "05-reset-password.jpg",
+      "section": "public",
+      "title": "Reset link",
+      "text": "An admin-issued one-time link that sets a new password and signs the user out everywhere."
+    },
+    {
+      "file": "06-not-found.jpg",
+      "section": "user",
+      "title": "Not found",
+      "text": "Unknown pages, and admin pages for anyone who is not an admin."
+    },
+    {
+      "file": "07-analyze-empty.jpg",
+      "section": "user",
+      "title": "Analyze",
+      "text": "Choose urine or stool, then drop, pick or photograph an image. Credits show in the header."
+    },
+    {
+      "file": "08-analyze-result.jpg",
+      "section": "user",
+      "title": "Result on the same screen",
+      "text": "Color category, swatch, confidence, image quality, intensity, clarity, the reference color chart with the category checked, limits and the disclaimer."
+    },
+    {
+      "file": "09-queue-upload.jpg",
+      "section": "user",
+      "title": "Queue upload",
+      "text": "The same picker on the dashboard; the analysis runs in the background."
+    },
+    {
+      "file": "10-queue-upload-photo-chosen.jpg",
+      "section": "user",
+      "title": "Photo chosen",
+      "text": "A preview of the chosen photo before it is queued."
+    },
+    {
+      "file": "11-job-done.jpg",
+      "section": "user",
+      "title": "Job page",
+      "text": "Refreshes itself while the job runs, then shows the result."
+    },
+    {
+      "file": "12-dashboard.jpg",
+      "section": "user",
+      "title": "Dashboard",
+      "text": "Credits, the five latest results and any jobs still running."
+    },
+    {
+      "file": "13-history.jpg",
+      "section": "user",
+      "title": "History",
+      "text": "Every result for this user, filterable by sample type; the trash button moves one to Trash."
+    },
+    {
+      "file": "14-history-detail.jpg",
+      "section": "user",
+      "title": "Result detail",
+      "text": "One saved result with its reference color chart, the prompt versions that produced it, and a Move to Trash button."
+    },
+    {
+      "file": "15-trash.jpg",
+      "section": "user",
+      "title": "Trash",
+      "text": "Deleted results wait here for 30 days: restore one, delete it forever, or empty the whole Trash. The sidebar shows how many are inside."
+    },
+    {
+      "file": "16-account.jpg",
+      "section": "user",
+      "title": "Account",
+      "text": "Change your own password."
+    },
+    {
+      "file": "17-admin-result-review.jpg",
+      "section": "admin",
+      "title": "Review a result",
+      "text": "Record the correct category and a note; this feeds the evaluation page."
+    },
+    {
+      "file": "18-admin-overview.jpg",
+      "section": "admin",
+      "title": "Overview",
+      "text": "Users, queue depth, failed jobs, credits granted and spent, analyses by sample type."
+    },
+    {
+      "file": "19-admin-users.jpg",
+      "section": "admin",
+      "title": "Users",
+      "text": "Everyone with an account, their role, status and credit balance."
+    },
+    {
+      "file": "20-admin-user-detail.jpg",
+      "section": "admin",
+      "title": "User detail",
+      "text": "Grant or remove credits with a note, see the ledger, issue a reset link, disable, change role."
+    },
+    {
+      "file": "21-admin-user-delete-confirm.jpg",
+      "section": "admin",
+      "title": "Delete a user",
+      "text": "Deleting asks for confirmation first and removes all of that user’s data."
+    },
+    {
+      "file": "22-admin-user-env-admin.jpg",
+      "section": "admin",
+      "title": "The .env admin",
+      "text": "The owner account is managed in .env, so it cannot be disabled, demoted or deleted here."
+    },
+    {
+      "file": "23-admin-invites.jpg",
+      "section": "admin",
+      "title": "Invites",
+      "text": "Create invites for users or admins; list them as pending, used, expired or revoked."
+    },
+    {
+      "file": "24-admin-prompts.jpg",
+      "section": "admin",
+      "title": "Prompts",
+      "text": "The shared rules and the urine and stool prompts, with the version each one uses now."
+    },
+    {
+      "file": "25-admin-prompt-history.jpg",
+      "section": "admin",
+      "title": "Prompt history",
+      "text": "Every saved version with its message and author; the active one is marked."
+    },
+    {
+      "file": "26-admin-prompt-edit.jpg",
+      "section": "admin",
+      "title": "Edit a prompt",
+      "text": "Each save needs a message and becomes a new version, like a commit."
+    },
+    {
+      "file": "27-admin-prompt-compare.jpg",
+      "section": "admin",
+      "title": "Compare versions",
+      "text": "A line diff between any two versions, including the code default."
+    },
+    {
+      "file": "28-admin-prompt-code-default.jpg",
+      "section": "admin",
+      "title": "Code default",
+      "text": "The prompt as shipped in the code, read-only."
+    },
+    {
+      "file": "29-admin-explanations.jpg",
+      "section": "admin",
+      "title": "Explanations",
+      "text": "The educational notes shown with each color category."
+    },
+    {
+      "file": "30-admin-explanations-edit.jpg",
+      "section": "admin",
+      "title": "Edit explanations",
+      "text": "One box per sample type and category, versioned like the prompts."
+    },
+    {
+      "file": "31-admin-settings.jpg",
+      "section": "admin",
+      "title": "Settings",
+      "text": "Override switches, the model, an encrypted API key, and what is in effect right now."
+    },
+    {
+      "file": "32-admin-results.jpg",
+      "section": "admin",
+      "title": "Results",
+      "text": "Every user’s results, filterable by sample type and user."
+    },
+    {
+      "file": "33-admin-evaluation.jpg",
+      "section": "admin",
+      "title": "Evaluation",
+      "text": "Accuracy, per-class precision, recall and F1, and a confusion matrix from reviewed results."
+    },
+    {
+      "file": "34-admin-account.jpg",
+      "section": "admin",
+      "title": "Admin account",
+      "text": "The .env admin’s password is managed in .env, so the form is replaced by a note."
+    },
+    {
+      "file": "35-history-share-strip.jpg",
+      "section": "user",
+      "title": "Share link",
+      "text": "After Share: the link, a Copy button and Revoke. Anyone with the link can see the result until it is revoked."
+    },
+    {
+      "file": "36-share-public.jpg",
+      "section": "public",
+      "title": "Shared result",
+      "text": "What anyone with a share link sees: the result card and nothing about the owner. No sign-in needed."
+    },
+    {
+      "file": "37-share-unavailable.jpg",
+      "section": "public",
+      "title": "Link not available",
+      "text": "The same page for a revoked link, a result in Trash, a disabled owner, sharing turned off or a made-up address."
+    },
+    {
+      "file": "38-admin-shares.jpg",
+      "section": "admin",
+      "title": "Shared links",
+      "text": "Every live link with its owner, clicks, last opened and status, plus View, Details and Revoke."
+    },
+    {
+      "file": "39-admin-share-detail.jpg",
+      "section": "admin",
+      "title": "Share link details",
+      "text": "One link with the last 100 views: time, full IP address and a shortened user-agent."
+    }
+  ]
+}

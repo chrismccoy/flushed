@@ -1,0 +1,43 @@
+<%#
+  Sticky top bar of the public layout (login, invite, reset, error, not found, share and front pages) and the
+  opening <main>. Shows the signed-in name and a Dashboard link when a user exists.
+  Included by layouts/public.ejs after partials/head.ejs; closed by partials/public/foot.ejs. The header and
+  <main> carry data-public-header and data-public-main so tests can find the public chrome without its classes.
+  Locals:
+    user: signed-in user or undefined
+    account: boolean; layouts/public.ejs sets it for the front page to add the credit pill and Log out button
+    balance: credits left (shown only with account for non-admins)
+    csrfToken: for the Log out form
+    brand: { name, icon }
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+-%>
+<%
+  // `account: true` (the front page) adds the credit pill and a Log out button for the signed-in user.
+  const showAccount = Boolean(locals.account && locals.user);
+%>
+<header class="pub-header-sticky" data-public-header>
+  <div class="mx-auto flex h-14 max-w-[1120px] items-center gap-3 px-5">
+    <a href="<%= paths.front %>" class="flex items-center gap-2.5 text-[15px] font-semibold tracking-tight text-slate-900">
+      <span class="brand-mark brand-mark-sm">
+        <%- include('../icon', { name: brand.icon }) %>
+      </span>
+      <%= brand.name %>
+    </a>
+    <span class="flex-1"></span>
+    <% if (locals.user) { %>
+      <span class="owner-only<%= showAccount ? ' hidden sm:inline-flex' : '' %>">
+        <%- include('../icon', { name: 'fa-solid fa-user' }) %> Signed in as <%= user.display_name %>
+      </span>
+      <% if (showAccount) { %>
+        <%- include('../credit-pill', { extra: 'whitespace-nowrap' }) %>
+      <% } %>
+      <a href="<%= paths.dashboard %>" class="btn btn-quiet btn-sm">
+        <%- include('../icon', { name: 'fa-solid fa-gauge-high' }) %> Dashboard
+      </a>
+      <% if (showAccount) { %>
+        <%- include('../logout-form', { variant: 'public' }) %>
+      <% } %>
+    <% } %>
+  </div>
+</header>
+<main class="pub-main" data-public-main>

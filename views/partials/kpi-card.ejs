@@ -1,0 +1,19 @@
+<%#
+  Small statistic card: label, tinted icon, big value and a help line. Included by pages/dashboard.ejs
+  and pages/admin/overview.ejs.
+  Locals:
+    label: card label
+    value: the number or text shown large
+    help: line under the value
+    icon: Font Awesome class string
+    tone: Tailwind classes for the icon tile (background and text colour)
+    widget: optional data-widget name; stat: optional data-stat name (test hooks)
+-%>
+<section class="card p-4"<% if (locals.widget) { %> data-widget="<%= widget %>"<% } %><% if (locals.stat) { %> data-stat="<%= stat %>"<% } %>>
+  <div class="flex items-start justify-between gap-3">
+    <p class="kpi-label"><%= label %></p>
+    <span class="grid h-8 w-8 place-items-center rounded-lg text-sm <%= tone %>"><%- include('icon', { name: icon }) %></span>
+  </div>
+  <p class="kpi-value"><%= value %></p>
+  <p class="help"><%= help %></p>
+</section>

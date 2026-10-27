@@ -1,0 +1,30 @@
+<%#
+  Reference color chart: one swatch tile per real color category of the sample type, with the
+  predicted category outlined, bold and checked. A display of the stored result only.
+  Included by partials/result.ejs. Hidden when the chart has no tiles.
+  The heading id (chart-title, which the section's aria-labelledby points at) is fixed unless idPrefix is
+  given: a page with two result cards passes a different idPrefix to each, as with partials/photo-picker.ejs.
+  Locals:
+    chart: chart from domain/reference-chart.js ({ items: [{ category, label, swatchClass, selected }],
+           selectedLabel, status })
+    idPrefix: optional prefix for the heading id
+-%>
+<%
+  const items = chart.items;
+  const statusClass = chart.selectedLabel ? 'chart-status-selected' : 'chart-status-none';
+  const titleId = `${locals.idPrefix || ''}chart-title`;
+%>
+<section class="chart" data-field="chart" aria-labelledby="<%= titleId %>"<% if (!items.length) { %> hidden<% } %>>
+  <h4 class="chart-title" id="<%= titleId %>">Reference color chart</h4>
+  <p class="chart-sub">The selected category is outlined and marked with a check.</p>
+  <p class="chart-status <%= statusClass %>" data-field="chart_status"><%= chart.status %></p>
+  <ul class="chart-grid" data-field="chart_grid">
+    <% items.forEach(function (item) { %>
+      <li class="chart-tile<%= item.selected ? ' chart-tile-selected' : '' %>" data-chart-tile data-category="<%= item.category %>"<% if (item.selected) { %> data-selected="true"<% } %> aria-label="<%= item.label %><%= item.selected ? ', predicted category' : '' %>">
+        <div class="chart-swatch <%= item.swatchClass %>" aria-hidden="true"></div>
+        <p class="chart-label"><%= item.label %><% if (item.selected) { %> <span aria-hidden="true">✓</span><% } %></p>
+      </li>
+    <% }); %>
+  </ul>
+  <p class="help">Colors are illustrative reference swatches, not calibrated medical standards.</p>
+</section>

@@ -1,0 +1,30 @@
+<%#
+  List of all users with a Manage button (signed-in shell).
+  Rendered by GET /admin/users (routes/pages/admin/users.js).
+  Locals:
+    title, notice (see partials/notices.ejs)
+    rows: [{ id, name, email, role, admin, accountStatus, balance, joined }] (admin: has the admin role, so no
+      balance; accountStatus: the Active/Disabled pill, accountStatus in routes/pages/admin/users.js)
+    pathTo: app.locals (config/paths.js PATH_TO), for links and form actions
+-%>
+<%- include('../../partials/notices') %>
+<div class="card">
+  <div class="overflow-x-auto">
+    <table class="data-table">
+      <thead><tr><th>Name</th><th>Email</th><th>Role</th><th>Status</th><th>Credits</th><th>Joined</th><th></th></tr></thead>
+      <tbody>
+        <% rows.forEach(function (u) { %>
+          <tr>
+            <td><%= u.name %></td>
+            <td><%= u.email %></td>
+            <td class="capitalize"><%= u.role %></td>
+            <td><%- include('../../partials/pill', u.accountStatus) %></td>
+            <td><%= u.admin ? 'n/a' : u.balance %></td>
+            <td><%= u.joined %></td>
+            <td class="text-right"><a href="<%= pathTo.adminUser(u.id) %>" class="btn btn-primary btn-sm">Manage</a></td>
+          </tr>
+        <% }); %>
+      </tbody>
+    </table>
+  </div>
+</div>

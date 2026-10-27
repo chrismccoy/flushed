@@ -1,0 +1,29 @@
+<%#
+  The public page layout (no sidebar): document head, the public top bar, the page body, the public footer,
+  the scripts and the document end. Every tag it opens it closes here.
+  Rendered by renderPublic (routes/respond.js) around a page view that was rendered first.
+  Two variants:
+    centred (sign-in, invite, reset, error, not found and the share pages): the body sits in the narrow
+      .pub-centre column and the footer has no brand mark
+    front (the front page): the body spans the page, the top bar adds the credit pill and Log out, and the
+      footer shows the brand mark
+  Locals:
+    page: { body, front } from renderPublic: the rendered page view (trusted server HTML) and the variant
+    title, meta: for partials/head.ejs
+    scripts, modules: optional string[]: classic scripts and ES modules under /js the page needs
+    the chrome locals needed by head and the public header (user, balance, csrfToken, brand)
+-%>
+<%- include('../partials/head') %>
+<% if (page.front) { %>
+<%- include('../partials/public/header', { account: true }) %>
+<%- page.body %>
+<%- include('../partials/public/foot', { mark: true }) %>
+<% } else { %>
+<%- include('../partials/public/header', { account: false }) %>
+  <div class="pub-centre">
+<%- page.body %>
+  </div>
+<%- include('../partials/public/foot', { mark: false }) %>
+<% } %>
+<%- include('../partials/page-scripts', { scripts: locals.scripts ?? [], modules: locals.modules ?? [] }) %>
+<%- include('../partials/foot') %>

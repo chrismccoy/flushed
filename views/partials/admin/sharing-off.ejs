@@ -1,0 +1,11 @@
+<%#
+  Banner shown while public share links are turned off in Settings.
+  Included by pages/admin/shares.ejs and pages/admin/share.ejs.
+  Locals: sharingOn: false shows the banner; true renders nothing.
+-%>
+<% if (!sharingOn) { %>
+  <div class="notice notice-error" role="alert">
+    <%- include('../icon', { name: 'fa-solid fa-circle-exclamation' }) %>
+    <span>Public share links are turned off in Settings. These links don't work until it's turned back on.</span>
+  </div>
+<% } %>

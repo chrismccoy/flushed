@@ -1,0 +1,55 @@
+<%#
+  Front page: choose and analyze a photo in place, with the result shown beside the form (the front variant of
+  layouts/public.ejs). Rendered by GET / (routes/pages/front.js), which passes modules: ['upload'] so the layout
+  loads public/js/upload.js; it posts to /analyze and puts the server-rendered result card into #result-slot.
+  Locals:
+    user, balance, csrfToken (global locals)
+    blocked: true when a non-admin has no credits (disables the Analyze button)
+    noCreditsMessage: text shown when blocked
+    maxMb: upload limit in MB; maxBytes: the same limit in bytes (the picker's own size check)
+    sampleTypes, isAdminUser: app.locals (the sample types; whether a user is an admin)
+    sampleTypesText: app.locals, the sample types as running text ("urine or stool")
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+    uploadMessages: app.locals (domain/upload-copy.js), for the script's failure message and busy label
+-%>
+<%- include('../partials/public/page-heading', { heading: 'Analyze a photo', subtitle: 'Take or choose a photo of a ' + sampleTypesText + ' sample to see its predicted color category.' }) %>
+<div class="grid gap-6 lg:grid-cols-2" data-front>
+  <div class="card">
+    <div class="card-head">
+      <%- include('../partials/icon', { name: 'fa-solid fa-camera', extra: 'text-slate-400' }) %> Photo
+    </div>
+    <div class="card-body">
+      <form id="analyze-form" action="<%= paths.analyze %>" method="post" enctype="multipart/form-data" novalidate
+            data-blocked="<%= blocked ? 'true' : 'false' %>" data-sign-in-path="<%= paths.login %>"
+            data-failed-message="<%= uploadMessages.analyzeFailed %>" data-busy-label="<%= uploadMessages.analyzing %>">
+        <%- include('../partials/photo-picker', { sampleTypes, maxMb, maxBytes }) %>
+
+        <div id="no-credits" class="notice notice-warn" role="status"<% if (!blocked) { %> hidden<% } %>>
+          <%- include('../partials/icon', { name: 'fa-solid fa-coins' }) %>
+          <span><%= noCreditsMessage %></span>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="submit" id="analyze-button" class="btn btn-primary" <%= blocked ? 'disabled' : '' %>>
+            <%- include('../partials/icon', { name: 'fa-solid fa-wand-magic-sparkles' }) %> <span data-label>Analyze color</span>
+          </button>
+          <% if (!isAdminUser(user)) { %>
+            <span class="text-xs text-slate-500" data-balance-note><%= costNote %></span>
+          <% } %>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-head">
+      <%- include('../partials/icon', { name: 'fa-solid fa-palette', extra: 'text-slate-400' }) %> Result
+    </div>
+    <div class="card-body" aria-live="polite">
+      <div id="result-empty">
+        <%- include('../partials/empty-state', { icon: 'fa-solid fa-camera', text: 'Your result appears here.', compact: true }) %>
+      </div>
+      <div id="result-slot" hidden></div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,12 @@
+<%#
+  Closes <main> opened by partials/public/header.ejs and optionally prints the small brand footer.
+  Included by layouts/public.ejs.
+  Locals: mark: boolean; true (the front page) prints the brand footer, false hides it.
+-%>
+</main>
+<% if (locals.mark ?? true) { %>
+  <footer class="pub-foot">
+    <%- include('../icon', { name: brand.icon }) %>
+    <span><%= brand.name %></span>
+  </footer>
+<% } %>

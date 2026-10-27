@@ -1,0 +1,21 @@
+<%#
+  Centered icon plus message block shown when a list or panel has nothing to display (marked data-empty-state).
+  Included by dashboard, history, job, result list and admin pages, and by the front page result slot.
+  Locals:
+    icon: Font Awesome class string for partials/icon.ejs
+    text: main message
+    note: optional second line
+    link: optional { href, label } rendered as a link
+    hide: optional boolean; renders the block with the hidden attribute
+    compact: optional boolean; a smaller icon and message (the front page result slot)
+-%>
+<div class="empty text-slate-400" data-empty-state<% if (locals.hide) { %> hidden<% } %>>
+  <%- include('icon', { name: icon, extra: locals.compact ? 'text-[34px] leading-none text-slate-300' : 'text-5xl text-slate-300' }) %>
+  <p class="<%= locals.compact ? 'mt-3.5 text-[13.5px] leading-5' : 'mt-3 text-sm' %> text-slate-500"><%= text %></p>
+  <% if (locals.note) { %>
+    <p class="mt-1 text-sm"><%= locals.note %></p>
+  <% } %>
+  <% if (locals.link) { %>
+    <a href="<%= locals.link.href %>" class="mt-3 inline-block text-sm text-brand-600 hover:underline"><%= locals.link.label %></a>
+  <% } %>
+</div>

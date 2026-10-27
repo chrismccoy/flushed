@@ -1,0 +1,24 @@
+<%#
+  Live public share links of every user, with "Older results" paging (signed-in shell).
+  Rendered by GET /admin/shares (routes/pages/admin/shares.js).
+  Locals:
+    title (chrome local)
+    rows: [{ id, owner, result, shared, clicks, lastOpened, status: { text, tone }, url }] (status: the pill)
+      (url: absolute public link, or null when it can no longer be derived)
+    sharingOn: false shows the "turned off" banner
+    clicksNote: the approximate-clicks note (routes/pages/admin/shares.js)
+    olderUrl: URL of the next older page, or null
+    notice: message such as "Share link revoked.", or null
+    csrfToken (chrome local)
+    pathTo: app.locals (config/paths.js PATH_TO), for links and form actions
+-%>
+<%- include('../../partials/notices') %>
+<%- include('../../partials/admin/sharing-off', { sharingOn }) %>
+<p class="help mb-3"><%= clicksNote %></p>
+<%- include('../../partials/data-card', {
+      card: {
+        rows, columns: ['Owner', 'Result', 'Shared', 'Clicks', 'Last opened', 'Status', ''], row: 'rows/admin-share',
+        empty: { icon: 'fa-solid fa-link', text: 'No shared links.' },
+      },
+    }) %>
+<%- include('../../partials/pager') %>

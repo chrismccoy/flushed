@@ -1,0 +1,11 @@
+<%#
+  User page: credit ledger table, oldest first, or an empty state.
+  Included by pages/admin/user.ejs.
+  Locals (passed explicitly by pages/admin/user.ejs): ledger: [{ when, delta, reason, actor, note }]
+-%>
+<%- include('../data-card', {
+      card: {
+        heading: 'Ledger', widget: 'ledger', extra: 'mt-6', rows: ledger, columns: ['Date', 'Change', 'Reason', 'By', 'Note'], row: 'rows/ledger',
+        empty: { icon: 'fa-solid fa-coins', text: 'No credit activity yet.' },
+      },
+    }) %>

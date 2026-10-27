@@ -1,0 +1,58 @@
+<%#
+  One saved result with its share controls and a "Move to Trash" button (signed-in shell).
+  Heading row: a Share button (POST) while the result has no live link and public sharing is on. Once
+  shared, a strip under the heading shows the link read-only with Copy (public/js/copy-link.js) and Revoke
+  (inline Yes/No confirm); both stay while sharing is off so the owner can still kill the link. When the
+  link can no longer be derived (the app secret changed) the strip says so and offers only Revoke.
+  Rendered by GET /dashboard/history/:id and a refused share POST (routes/pages/history.js).
+  Locals:
+    title, csrfToken (chrome locals)
+    result: result view of the analysis (see partials/result.ejs)
+    when: formatted creation time
+    share: { url, createdAt, reshowable } for the live link, or null; `url` is null when not reshowable
+    sharingOn: whether public sharing is on (the Share button is hidden when off)
+    notice: message such as "Share link created.", or null
+    error: message such as "Sharing is turned off.", or undefined
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+    pathTo: app.locals (config/paths.js PATH_TO), for the ones with an id, block or token
+-%>
+<%- include('../partials/notices') %>
+<% if (share) { %>
+  <div class="card mb-4" data-share-strip>
+    <div class="card-body space-y-3">
+      <% if (share.reshowable) { %>
+        <div class="flex flex-wrap items-center gap-2">
+          <label for="share-url" class="sr-only">Share link</label>
+          <input id="share-url" type="text" readonly value="<%= share.url %>" class="field-input min-w-0 flex-1 basis-64 font-mono text-xs" data-share-url />
+          <%- include('../partials/copy-button', { url: share.url }) %>
+        </div>
+        <p class="text-sm text-slate-500">Anyone with this link can see this result. It doesn't expire.</p>
+      <% } else { %>
+        <p class="text-sm text-slate-600" data-share-unreshowable>This link can't be shown again. Revoke it and share again to get a new one.</p>
+      <% } %>
+      <div class="flex flex-wrap items-center gap-2" data-confirm>
+        <%- include('../partials/danger-confirm', {
+              icon: 'fa-solid fa-link-slash', label: 'Revoke',
+              action: pathTo.historyItem(result.id, 'unshare'), prompt: 'Revoke this link? It stops working at once.',
+            }) %>
+        <span class="text-xs text-slate-400">Shared <%= share.createdAt %></span>
+      </div>
+    </div>
+  </div>
+<% } %>
+<div class="card">
+  <div class="card-head">
+    <%- include('../partials/icon', { name: 'fa-solid fa-palette', extra: 'text-slate-400' }) %> <span class="capitalize"><%= result.sample_type %></span> · <%= when %>
+    <% if (share) { %><%- include('../partials/shared-pill') %><% } %>
+    <a href="<%= paths.history %>" class="ml-auto text-xs text-brand-600 hover:underline">Back to history</a>
+  </div>
+  <div class="card-body">
+    <%- include('../partials/result', { result }) %>
+    <div class="mt-6 flex flex-wrap items-center gap-2 border-t border-slate-100 pt-4" data-confirm>
+      <%- include('../partials/danger-confirm', {
+            icon: 'fa-regular fa-trash-can', label: 'Move to Trash',
+            action: pathTo.historyItem(result.id, 'delete'), prompt: 'Move this result to Trash?',
+          }) %>
+    </div>
+  </div>
+</div>

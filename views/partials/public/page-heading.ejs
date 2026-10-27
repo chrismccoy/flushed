@@ -1,0 +1,32 @@
+<%#
+  Page heading block for public pages: title, optional subtitle and optional action links.
+  Included by pages/front.ejs.
+  Locals:
+    heading: the <h1> text
+    subtitle: optional line under the heading
+    headingIcon: optional { name, extra } icon before the heading
+    actions: optional array of { href, label, icon, small } links
+-%>
+<%
+  const headActions = locals.actions ?? [];
+  const headIcon = locals.headingIcon ?? null;
+%>
+<div class="pub-head">
+  <div>
+    <h1 class="text-xl font-semibold tracking-tight text-slate-900">
+      <% if (headIcon) { %><%- include('../icon', { name: headIcon.name, extra: headIcon.extra }) %> <% } %><%= heading %>
+    </h1>
+    <% if (locals.subtitle) { %>
+      <p class="mt-1 text-sm text-slate-500"><%= subtitle %></p>
+    <% } %>
+  </div>
+  <% if (headActions.length) { %>
+    <div class="flex flex-wrap items-center gap-2">
+      <% headActions.forEach(function (action) { %>
+        <a href="<%= action.href %>" class="btn btn-quiet<%= action.small ? ' btn-sm' : '' %>">
+          <%- include('../icon', { name: action.icon }) %> <%= action.label %>
+        </a>
+      <% }); %>
+    </div>
+  <% } %>
+</div>

@@ -1,0 +1,20 @@
+<%#
+  One row of the admin results list, with View and Delete.
+  Rendered by partials/data-card.ejs for pages/admin/results.ejs.
+  Locals: item: { id, when, owner, sampleType, label, confidence, imageQuality, reviewed }; pathTo (app locals).
+-%>
+<tr data-result-row>
+  <td><%= item.when %></td>
+  <td><%= item.owner %></td>
+  <td class="capitalize"><%= item.sampleType %></td>
+  <td class="capitalize"><%= item.label %></td>
+  <td class="capitalize"><%= item.confidence %></td>
+  <td class="capitalize"><%= item.imageQuality %></td>
+  <td><%= item.reviewed ? 'Yes' : 'No' %></td>
+  <td>
+    <%- include('../row-actions', {
+          viewHref: pathTo.adminResult(item.id),
+          deleteAction: pathTo.adminResult(item.id, 'delete'),
+        }) %>
+  </td>
+</tr>

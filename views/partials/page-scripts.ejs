@@ -1,0 +1,11 @@
+<%#
+  Emits the page's script tags: classic scripts and ES modules, all from /js (no inline scripts, CSP).
+  Included by layouts/shell.ejs and layouts/public.ejs.
+  Locals:
+    scripts: optional string[] of classic script names (files under public/js, without extension)
+    modules: optional string[] of ES module names, loaded with type="module"
+-%>
+<% (locals.scripts ?? []).forEach(function (name) { %>
+<script src="/js/<%= name %>.js"></script><% }); %>
+<% (locals.modules ?? []).forEach(function (name) { %>
+<script type="module" src="/js/<%= name %>.js"></script><% }); %>

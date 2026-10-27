@@ -1,0 +1,11 @@
+<%#
+  Role select, one option per role in domain/roles.js ROLES. Included by pages/admin/invites.ejs and
+  partials/admin/user-profile.ejs.
+  Locals: selected: 'user' or 'admin'; roles, roleLabels (app locals); idPrefix: optional prefix for the select id
+    (the including page's label must use the same id), so two copies on one page stay unique
+-%>
+<select id="<%= locals.idPrefix || '' %>role" name="role" class="field-input">
+<% roles.forEach(function (role) { -%>
+  <option value="<%= role %>"<%= selected === role ? ' selected' : '' %>><%= roleLabels[role] %></option>
+<% }); -%>
+</select>

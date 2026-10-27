@@ -1,0 +1,18 @@
+<%#
+  The prompt editor's field: one textarea with the instructions. Included by pages/admin/block-edit.ejs for a
+  prompt block, which passes these locals explicitly.
+  Locals:
+    label: block label
+    fixedCopy: note about the fixed output format
+    body: prompt text
+-%>
+<%# The <textarea> opening tag is followed by a newline on purpose: HTML drops one newline right after <textarea>, so without it a body that starts with a newline (the code-default prompts do) would lose it on save. %>
+<section class="card">
+  <div class="card-head"><h2><%= label %></h2></div>
+  <div class="card-body">
+    <p class="help mb-3"><%= fixedCopy %></p>
+    <label for="body" class="field-label">Instructions</label>
+    <textarea id="body" name="body" rows="24" class="field-input font-mono text-xs">
+<%= body %></textarea>
+  </div>
+</section>

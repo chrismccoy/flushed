@@ -1,0 +1,40 @@
+<%#
+  Health tips section of the result card: practical tips, the "when to seek medical care" panel with an
+  urgency pill, and source links. General education from the snapshot stored with the analysis
+  (domain/health-tips.js), never advice or a diagnosis.
+  Included by partials/result.ejs when the result has a snapshot (rows saved before the feature have none).
+  data-field attributes are test hooks.
+  Locals:
+    health: { urgency, title, tips: string[], when_to_seek_care, sources: [{ label, url }], pill, careClass }
+      (pill { text, cls } or null, and careClass, come from urgencyDisplay in domain/health-tips.js via
+      domain/result-view.js)
+-%>
+<div class="space-y-3" data-field="health_tips">
+  <div class="notice notice-neutral mb-0">
+    <%- include('icon', { name: 'fa-solid fa-list-check' }) %>
+    <div class="min-w-0">
+      <p class="break-words font-semibold">Practical tips · <%= health.title %></p>
+      <ul class="mt-1 list-disc space-y-1 pl-5" data-field="health_tip_items">
+        <% health.tips.forEach(function (text) { %><li class="break-words"><%= text %></li><% }); %>
+      </ul>
+    </div>
+  </div>
+
+  <div class="notice <%= health.careClass %> mb-0" data-field="seek_care">
+    <%- include('icon', { name: 'fa-solid fa-stethoscope' }) %>
+    <div class="min-w-0">
+      <% if (health.pill) { %><span class="urgency-pill <%= health.pill.cls %>" data-field="urgency"><%= health.pill.text %></span><% } %>
+      <p class="break-words font-semibold">When to seek medical care</p>
+      <p class="mt-1 break-words"><%= health.when_to_seek_care %></p>
+    </div>
+  </div>
+
+  <div class="pl-3.5 text-ui">
+    <p class="kpi-label">Sources</p>
+    <ul class="mt-1 list-disc space-y-1 pl-5" data-field="health_sources">
+      <% health.sources.forEach(function (source) { %>
+        <li class="break-words"><a class="text-blue-600 underline" href="<%= source.url %>" target="_blank" rel="noopener noreferrer"><%= source.label %><span class="sr-only"> (opens in new tab)</span> <%- include('icon', { name: 'fa-solid fa-arrow-up-right-from-square', extra: 'text-[10px]' }) %></a></li>
+      <% }); %>
+    </ul>
+  </div>
+</div>

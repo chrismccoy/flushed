@@ -1,0 +1,7 @@
+<%#
+  Renders a decorative Font Awesome <i> icon (aria-hidden). Included wherever an icon is shown.
+  Locals:
+    name: Font Awesome class string, e.g. 'fa-solid fa-camera'
+    extra: optional extra CSS classes
+-%>
+<i class="<%= name %><%= locals.extra ? ' ' + locals.extra : '' %>" aria-hidden="true"></i>

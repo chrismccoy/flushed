@@ -1,0 +1,73 @@
+<%#
+  The user's Trash: deleted results with Restore and Delete forever per row and an Empty trash button,
+  each Delete forever / Empty trash behind the inline Yes/No confirm (signed-in shell).
+  Below the sm breakpoint the Sample, Analyzed and Trashed columns are hidden and
+  their facts move under the result, so the actions fit a phone screen without sideways scrolling.
+  Rendered by GET /dashboard/trash (routes/pages/trash.js).
+  Locals:
+    title, csrfToken (chrome locals)
+    rows: result views with extra `when` (analyzed), `trashedWhen` (moved to Trash), `purgeOn` (YYYY-MM-DD) and
+      `shared` (still has a live share link, paused while in Trash; shows the "Shared" pill)
+      [{ id, sample_type, label, swatch_class, when, trashedWhen, purgeOn, shared }]
+    retentionDays: days a result stays in Trash
+    olderUrl: URL of the next older page, or null
+    notice: message such as "Result restored.", or null
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+    pathTo: app.locals (config/paths.js PATH_TO), for the ones with an id, block or token
+-%>
+<%- include('../partials/notices') %>
+<% if (rows.length) { %>
+  <p class="mb-4 text-sm text-slate-500">
+    Deleted results stay here for <%= plural(retentionDays, 'day') %>, then they are deleted forever.
+    Restore one to put it back in your history.
+  </p>
+<% } %>
+<div class="card">
+  <% if (rows.length) { %>
+    <div class="overflow-x-auto">
+      <table class="data-table">
+        <thead><tr><th class="hidden sm:table-cell">Sample</th><th>Result</th><th class="hidden sm:table-cell">Analyzed</th><th class="hidden sm:table-cell">Trashed</th><th class="text-right"><span class="sr-only">Actions</span></th></tr></thead>
+        <tbody>
+          <% rows.forEach(function (item) { %>
+            <tr data-trash-row>
+              <td class="hidden capitalize sm:table-cell"><%= item.sample_type %></td>
+              <td>
+                <%- include('../partials/result-label', { item }) %>
+                <p class="mt-1 text-xs text-slate-500 sm:hidden"><span class="capitalize"><%= item.sample_type %></span> · trashed <span class="whitespace-nowrap"><%= item.trashedWhen %></span></p>
+                <p class="mt-0.5 text-xs text-slate-400 sm:hidden">Deleted forever on <span class="whitespace-nowrap"><%= item.purgeOn %></span></p>
+              </td>
+              <td class="hidden whitespace-nowrap sm:table-cell"><%= item.when %></td>
+              <td class="hidden whitespace-nowrap sm:table-cell">
+                <%= item.trashedWhen %>
+                <p class="mt-0.5 text-xs text-slate-400">Deleted forever on <%= item.purgeOn %></p>
+              </td>
+              <td>
+                <div class="flex flex-wrap items-center justify-end gap-1.5" data-confirm>
+                  <%- include('../partials/post-button', {
+                        post: {
+                          action: pathTo.trashItem(item.id, 'restore'), label: 'Restore', btn: 'btn-quiet btn-sm',
+                          icon: 'fa-solid fa-rotate-left', confirmHide: true,
+                        },
+                      }) %>
+                  <%- include('../partials/danger-confirm', {
+                        icon: 'fa-solid fa-fire', label: 'Delete forever', action: pathTo.trashItem(item.id, 'purge'), prompt: 'Delete forever?',
+                      }) %>
+                </div>
+              </td>
+            </tr>
+          <% }); %>
+        </tbody>
+      </table>
+    </div>
+  <% } else { %>
+    <div class="card-body">
+      <%- include('../partials/empty-state', {
+            icon: 'fa-regular fa-trash-can',
+            text: 'Trash is empty.',
+            note: `Results you delete stay here for ${plural(retentionDays, 'day')}, then they are deleted forever.`,
+            link: { href: paths.history, label: 'Back to history' },
+          }) %>
+    </div>
+  <% } %>
+</div>
+<%- include('../partials/pager') %>

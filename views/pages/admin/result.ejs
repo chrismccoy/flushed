@@ -1,0 +1,58 @@
+<%#
+  One result as admin: the result card plus the human reference review form (signed-in shell).
+  Rendered by GET /admin/results/:id and POST /admin/results/:id/review on errors (routes/pages/admin/results.js).
+  Locals:
+    title, csrfToken (chrome locals); notice, error (see partials/notices.ejs)
+    result: result view (see partials/result.ejs)
+    when: formatted creation time
+    owner: name of the user who made the analysis
+    labels: allowed reference labels for the sample type
+    maxNote: maximum note length
+    form: { reference_label, reviewer_correct ('true', 'false' or ''), reviewer_note } form values
+    notSet: true when form.reviewer_correct is neither 'true' nor 'false' (checks "Not set")
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+    pathTo: app.locals (config/paths.js PATH_TO), for the ones with an id, block or token
+-%>
+<%- include('../../partials/notices') %>
+<div class="grid gap-6 lg:grid-cols-2">
+  <div class="card">
+    <div class="card-head">
+      <span class="capitalize"><%= result.sample_type %></span> · <%= when %> · <%= owner %>
+      <a href="<%= paths.admin.results %>" class="ml-auto text-xs text-brand-600 hover:underline">All results</a>
+    </div>
+    <div class="card-body">
+      <%- include('../../partials/result', { result }) %>
+    </div>
+  </div>
+  <section class="card">
+    <div class="card-head"><h2>Human reference review</h2></div>
+    <div class="card-body">
+      <form action="<%= pathTo.adminResult(result.id, 'review') %>" method="post" class="space-y-4">
+        <%- include('../../partials/csrf-field') %>
+        <div>
+          <label for="reference_label" class="field-label">Reference label</label>
+          <select id="reference_label" name="reference_label" class="field-input">
+            <option value="">— none —</option>
+            <% labels.forEach(function (l) { %>
+              <option value="<%= l %>"<%= l === form.reference_label ? ' selected' : '' %>><%= categoryLabel(l) %></option>
+            <% }); %>
+          </select>
+        </div>
+        <fieldset>
+          <legend class="field-label">Was the model correct?</legend>
+          <div class="flex gap-4 text-sm">
+            <label><input type="radio" name="reviewer_correct" value="true"<%= form.reviewer_correct === 'true' ? ' checked' : '' %> /> Correct</label>
+            <label><input type="radio" name="reviewer_correct" value="false"<%= form.reviewer_correct === 'false' ? ' checked' : '' %> /> Incorrect</label>
+            <label><input type="radio" name="reviewer_correct" value=""<%= notSet ? ' checked' : '' %> /> Not set</label>
+          </div>
+        </fieldset>
+        <div>
+          <label for="reviewer_note" class="field-label">Note</label>
+          <textarea id="reviewer_note" name="reviewer_note" rows="4" maxlength="<%= maxNote %>" class="field-input">
+<%= form.reviewer_note %></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Save review</button>
+      </form>
+    </div>
+  </section>
+</div>

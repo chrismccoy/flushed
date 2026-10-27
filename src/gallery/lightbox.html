@@ -1,0 +1,39 @@
+  <div id="lightbox" hidden
+    class="fixed inset-0 z-[999] flex flex-col items-center justify-center gap-2 bg-black/[0.92] p-2 backdrop-blur"
+    role="dialog" aria-modal="true" aria-label="Screenshot">
+
+    <div class="flex w-full max-w-[1000px] flex-shrink-0 items-center justify-between">
+      <div class="flex items-center gap-[10px]">
+        <span id="lb-counter" class="text-sm font-bold text-white"></span>
+        <span id="lb-title" class="text-xs text-white/50"></span>
+      </div>
+      <div class="flex items-center gap-2">
+        <a id="lb-save" download href="#" class="flex items-center gap-[5px] rounded-[10px] border border-white/[0.12] bg-white/[0.08] px-3 py-[6px] text-xs text-white/60 transition-colors hover:bg-white/[0.15] hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-[13px] w-[13px]"><path d="M12 3v12M7 12l5 5 5-5M5 21h14" /></svg> Save
+        </a>
+        <button type="button" id="lb-close" aria-label="Close" class="flex h-9 w-9 items-center justify-center rounded-[10px] border border-white/[0.12] bg-white/[0.08] text-base text-white/60 transition-all hover:bg-white/[0.15] hover:text-white">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-4 w-4"><path d="M6 6l12 12M18 6L6 18" /></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="flex w-full max-w-[1000px] flex-1 items-center justify-center gap-4 overflow-hidden">
+      <button type="button" id="lb-prev" aria-label="Previous image" class="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-white/10 text-[18px] text-white backdrop-blur transition-all hover:border-white/30 hover:bg-white/20 max-[600px]:h-9 max-[600px]:w-9 max-[600px]:text-sm">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-[18px] w-[18px]"><path d="M15 5l-7 7 7 7" /></svg>
+      </button>
+      <div class="flex max-h-[65vh] flex-1 items-center justify-center overflow-hidden">
+        <img id="lb-image" src="" alt=""
+          class="max-h-[65vh] max-w-full rounded-2xl border border-white/[0.08] object-contain shadow-[0_20px_60px_rgba(0,0,0,0.6)] transition-opacity max-[600px]:max-h-[55vh]" />
+      </div>
+      <button type="button" id="lb-next" aria-label="Next image" class="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full border border-white/[0.12] bg-white/10 text-[18px] text-white backdrop-blur transition-all hover:border-white/30 hover:bg-white/20 max-[600px]:h-9 max-[600px]:w-9 max-[600px]:text-sm">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="h-[18px] w-[18px]"><path d="M9 5l7 7-7 7" /></svg>
+      </button>
+    </div>
+
+    <p id="lb-caption" class="max-w-[600px] text-center text-[13px] text-white/70"></p>
+    <p class="text-center text-[11px] text-white/30 max-[600px]:hidden">
+      ← → to move &nbsp;·&nbsp; Esc to close
+    </p>
+    <div id="lb-strip"
+      class="flex max-w-[1000px] gap-2 overflow-x-auto py-1 [scrollbar-color:rgba(255,255,255,0.2)_transparent] [scrollbar-width:thin] [&::-webkit-scrollbar-thumb]:rounded-[2px] [&::-webkit-scrollbar-thumb]:bg-white/20 [&::-webkit-scrollbar]:h-1 max-[600px]:hidden"></div>
+  </div>

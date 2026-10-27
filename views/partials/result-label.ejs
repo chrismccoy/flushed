@@ -1,0 +1,7 @@
+<%#
+  A result in a list cell: its mini swatch and category label, and the "Shared" pill while it has a live
+  share link. Included by partials/rows/history.ejs and pages/trash.ejs.
+  Locals:
+    item: list row { swatch_class, label, shared }
+-%>
+<span class="capitalize"><span class="swatch <%= item.swatch_class %> mr-2 inline-block h-4 w-4 align-middle" aria-hidden="true" data-swatch></span><%= item.label %></span><% if (item.shared) { %> <%- include('shared-pill', { extra: 'ml-1.5' }) %><% } %>

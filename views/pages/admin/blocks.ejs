@@ -1,0 +1,30 @@
+<%#
+  Overview cards for a set of blocks, each showing its active source and links to edit, history and the code default (signed-in shell).
+  Rendered by GET /admin/prompts and GET /admin/explanations (routes/pages/admin/versions.js).
+  Locals:
+    title (chrome local)
+    cards: [{ block, label, sourceLabel, sourceTone (amber for an admin version, green for the code default), ref, versions }]
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+    pathTo: app.locals (config/paths.js PATH_TO), for the ones with an id, block or token
+-%>
+<div class="grid gap-4 md:grid-cols-2 xl:grid-cols-3">
+  <% cards.forEach(function (c) { %>
+    <section class="card" data-block="<%= c.block %>">
+      <div class="card-head"><h2><%= c.label %></h2></div>
+      <div class="card-body text-sm">
+        <p>
+          Active source:
+          <%- include('../../partials/pill', { text: c.sourceLabel, tone: c.sourceTone }) %>
+        </p>
+        <p class="help font-mono"><%= c.ref %></p>
+        <p class="help"><%= plural(c.versions, 'saved version') %></p>
+        <div class="mt-4 flex gap-2">
+          <a href="<%= pathTo.block(c.block, 'edit') %>" class="btn btn-primary btn-sm">Edit</a>
+          <a href="<%= pathTo.block(c.block) %>" class="btn btn-quiet btn-sm">History</a>
+          <a href="<%= pathTo.block(c.block, 'default') %>" class="btn btn-quiet btn-sm">View code default</a>
+        </div>
+      </div>
+    </section>
+  <% }); %>
+</div>
+<p class="help mt-4">Edits only take effect while the matching switch is on in <a href="<%= paths.admin.settings %>" class="text-brand-600 hover:underline">Settings</a>.</p>

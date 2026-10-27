@@ -1,0 +1,50 @@
+import { Router } from 'express';
+import { renderPublic, seeOther, withFormErrors } from '../respond.js';
+import { setSessionCookie } from '../session.js';
+import { formLimit } from '../rate-limit.js';
+import { MAX_DISPLAY_NAME } from '../../domain/limits.js';
+import { normalizeEmail } from '../../lib/email.js';
+import { PATHS } from '../../config/paths.js';
+
+export function createInviteRouter({ authService, session, invitesService, publicFormLimiter }) {
+  const router = Router();
+
+  function render(req, res, { status = 200, error = null } = {}) {
+    return renderPublic(res.status(status), 'pages/invite', {
+      title: 'Create your account',
+      maxDisplayName: MAX_DISPLAY_NAME,
+      problem: invitesService.problemForToken(req.params.token),
+      error,
+      token: req.params.token,
+      form: {
+        display_name: String(req.body?.display_name ?? ''),
+        email: String(req.body?.email ?? ''),
+      },
+    });
+  }
+
+  router.get(`${PATHS.invite}/:token`, (req, res) => render(req, res));
+
+  const limit = formLimit({ limiter: publicFormLimiter, key: (req) => `invite|${req.ip}`, render });
+
+  router.post(`${PATHS.invite}/:token`, limit, (req, res) => {
+    const email = normalizeEmail(req.body?.email);
+    const password = String(req.body?.password ?? '');
+    return withFormErrors(
+      res,
+      async () => {
+        await invitesService.redeem(req.params.token, {
+          email,
+          displayName: req.body?.display_name,
+          password,
+        });
+        const { token } = await authService.signIn(email, password);
+        setSessionCookie(res, session, token);
+        return seeOther(res, PATHS.front);
+      },
+      (message) => render(req, res, { status: 400, error: message }),
+    );
+  });
+
+  return router;
+}

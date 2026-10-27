@@ -1,0 +1,29 @@
+<%#
+  All users' results with sample and user filters and "Older results" paging (signed-in shell).
+  Rendered by GET /admin/results (routes/pages/admin/results.js).
+  Locals:
+    title (chrome local)
+    rows: [{ id, when, owner, sampleType, label, confidence, imageQuality, reviewed }]
+    sampleType: active filter ('' for all)
+    sampleTypes: app.locals, the filter options
+    userId: active user id filter, or empty
+    olderUrl: URL of the next older page, or null
+    notice: message such as "Moved to Trash.", or null
+    csrfToken (chrome local)
+    paths: app.locals (config/paths.js PATHS), for links and form actions
+    pathTo: app.locals (config/paths.js PATH_TO), for the ones with an id, block or token
+-%>
+<%- include('../../partials/notices') %>
+<form method="get" action="<%= paths.admin.results %>" class="filter-bar">
+  <%- include('../../partials/sample-select', { allowAll: true }) %>
+  <label for="user_id" class="field-label">User ID</label>
+  <input id="user_id" name="user_id" type="number" min="1" inputmode="numeric" value="<%= userId || '' %>" class="field-input w-28" />
+  <button type="submit" class="btn btn-quiet btn-sm">Filter</button>
+</form>
+<%- include('../../partials/data-card', {
+      card: {
+        rows, columns: ['Date', 'User', 'Sample', 'Label', 'Confidence', 'Quality', 'Reviewed', ''], row: 'rows/admin-result',
+        empty: { icon: 'fa-solid fa-list-check', text: 'No results match.' },
+      },
+    }) %>
+<%- include('../../partials/pager') %>

@@ -1,0 +1,37 @@
+<%#
+  A card holding a data table with one row per item, or an empty state when there are no items.
+  Included by pages/history.ejs, pages/admin/results.ejs, pages/admin/shares.ejs, pages/admin/share.ejs and
+  partials/admin/user-ledger.ejs. Pages whose list card differs (Trash, Invites, the admin overview) keep their
+  own markup.
+  Locals: card (one object, so nothing is inherited from the including page):
+    rows: the items, one table row each
+    columns: header cell texts in order ('' for an unlabelled actions column)
+    row: partial under views/partials that renders one <tr> from its `item` local, e.g. 'rows/history'; it also
+      sees the page's locals (paths, pathTo, csrfToken)
+    empty: partials/empty-state.ejs locals ({ icon, text, note?, link? }) shown when there are no rows
+    heading: optional card heading; the card is then a <section> with a card-head <h2>
+    note: optional help line under the heading
+    widget: optional data-widget hook
+    extra: optional extra classes on the card
+-%>
+<% const tag = card.heading ? 'section' : 'div'; -%>
+<<%= tag %> class="card<%= card.extra ? ' ' + card.extra : '' %>"<% if (card.widget) { %> data-widget="<%= card.widget %>"<% } %>>
+  <% if (card.heading) { %><div class="card-head"><h2><%= card.heading %></h2></div><% } %>
+  <% if (card.note) { %><p class="help px-4 pt-3"><%= card.note %></p><% } %>
+  <% if (card.rows.length) { %>
+    <div class="overflow-x-auto">
+      <table class="data-table">
+        <thead><tr><% card.columns.forEach(function (label) { %><th><%= label %></th><% }); %></tr></thead>
+        <tbody>
+          <% card.rows.forEach(function (item) { %>
+            <%- include(card.row, { item }) %>
+          <% }); %>
+        </tbody>
+      </table>
+    </div>
+  <% } else { %>
+    <div class="card-body">
+      <%- include('empty-state', { note: null, link: null, hide: false, compact: false, ...card.empty }) %>
+    </div>
+  <% } %>
+</<%= tag %>>

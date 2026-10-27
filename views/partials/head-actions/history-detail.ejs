@@ -1,0 +1,11 @@
+<%#
+  Heading action of pages/history-detail.ejs: the Share button (POST) while the result has no live link and
+  public sharing is on; nothing otherwise. Rendered by renderInShell (routes/pages/history.js) into the shell's
+  heading row.
+  Locals: as pages/history-detail.ejs (share, sharingOn, result; pathTo from app.locals).
+-%>
+<% if (!share && sharingOn) { %>
+  <%- include('../post-button', {
+        post: { action: pathTo.historyItem(result.id, 'share'), label: 'Share', btn: 'btn-primary btn-sm', icon: 'fa-solid fa-share-nodes' },
+      }) %>
+<% } %>
