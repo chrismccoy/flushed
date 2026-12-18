@@ -8,7 +8,6 @@ function assertCount(n) {
   if (!isCount(n)) throw new RangeError(`credit amount must be a whole number of 1 or more, got ${n}`);
 }
 
-
 export function createCreditsRepository(db, { now = systemNow } = {}) {
   const NOT_REFUNDED = 'NOT EXISTS (SELECT 1 FROM credit_ledger f WHERE f.refund_of = r.id)';
   const balanceStmt = db.prepare('SELECT COALESCE(SUM(delta), 0) AS b FROM credit_ledger WHERE user_id = ?');
@@ -120,5 +119,3 @@ export function createCreditsRepository(db, { now = systemNow } = {}) {
     },
   };
 }
-
-

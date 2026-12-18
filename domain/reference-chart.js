@@ -5,7 +5,6 @@ const NOT_A_COLOR = new Set([OTHER, INCONCLUSIVE]);
 
 export const NO_SELECTION_TEXT = 'No reliable color selected';
 
-
 function hasReliableColor(result) {
   return (
     !NOT_A_COLOR.has(result.classification) && result.sample_detected !== false && result.image_quality !== INCONCLUSIVE

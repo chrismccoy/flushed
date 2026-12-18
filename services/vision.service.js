@@ -5,7 +5,6 @@ import { userMessage } from '../domain/instructions.js';
 
 const IMAGE_DETAIL = 'high';
 
-
 export function createVisionService({ config, makeClient } = {}) {
   const openai = config?.openai ?? {};
   const build =

@@ -4,7 +4,6 @@ import { ADMIN, USER } from '../domain/roles.js';
 
 const PUBLIC_COLS = 'id, email, display_name, role, disabled, created_at, updated_at';
 
-
 export function createUsersRepository(db, { now = systemNow } = {}) {
   const insertStmt = db.prepare('INSERT INTO users (email, display_name, password_hash, role) VALUES (?, ?, ?, ?)');
   const byEmailStmt = db.prepare(`SELECT ${PUBLIC_COLS} FROM users WHERE email = ?`);
@@ -40,5 +39,3 @@ export function createUsersRepository(db, { now = systemNow } = {}) {
     },
   };
 }
-
-

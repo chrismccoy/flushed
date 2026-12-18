@@ -13,8 +13,6 @@ import { encrypt } from '../lib/secret-box.js';
 import { wholeNumberOrBlank } from '../lib/params.js';
 import { MAX_API_KEY_LENGTH } from '../domain/limits.js';
 
-
-
 export function createSettingsService({ db, settings, encKey }) {
   function current() {
     const stored = settings.all();

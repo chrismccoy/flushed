@@ -31,8 +31,7 @@ function removeStaleE2eDirs() {
     try {
       if (isAlive(Number(match[1])) && Date.now() - fs.statSync(dir).mtimeMs <= STALE_DIR_MS) continue;
       fs.rmSync(dir, { recursive: true, force: true, maxRetries: 2 });
-    } catch {
-    }
+    } catch {}
   }
 }
 

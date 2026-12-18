@@ -3,7 +3,6 @@ import { nowIso, systemNow } from '../lib/time.js';
 
 const ACTIVE = `status IN (${ACTIVE_JOB_STATUSES.map((s) => `'${s}'`).join(', ')})`;
 
-
 export function createJobsRepository(db, { now = systemNow } = {}) {
   const insertStmt = db.prepare(
     `INSERT INTO jobs (user_id, sample_type, status) VALUES (?, ?, '${JOB_STATUS.pending}')`,
@@ -41,4 +40,3 @@ export function createJobsRepository(db, { now = systemNow } = {}) {
     activeForUser: (userId) => activeForUserStmt.all(userId),
   };
 }
-

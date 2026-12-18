@@ -1,7 +1,6 @@
 import { hashToken } from '../lib/tokens.js';
 import { nowIso, systemNow } from '../lib/time.js';
 
-
 export function createInvitesRepository(db, { now = systemNow } = {}) {
   const insertStmt = db.prepare(
     'INSERT INTO invites (token_hash, role, label, created_by, created_at, expires_at, token_enc) VALUES (?, ?, ?, ?, ?, ?, ?)',
@@ -37,4 +36,3 @@ export function createInvitesRepository(db, { now = systemNow } = {}) {
     markUsed: (id, userId) => markUsedStmt.run(nowIso(now), userId, id).changes === 1,
   };
 }
-

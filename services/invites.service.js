@@ -8,7 +8,6 @@ import { createLinkLookup } from '../domain/links.js';
 import { isRole } from '../domain/roles.js';
 import { INVITE_DAYS, MAX_INVITE_LABEL } from '../domain/limits.js';
 
-
 export function createInvitesService({ db, invites, users, authService, encKey = null, now = systemNow }) {
   const links = createLinkLookup({
     byToken: (token) => invites.byToken(token),

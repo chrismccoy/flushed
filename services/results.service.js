@@ -1,6 +1,5 @@
 import { delegateMethods } from '../lib/delegate.js';
 
-
 export function createResultsService({ analyses }) {
   return {
     ...delegateMethods(analyses, [

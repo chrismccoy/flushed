@@ -59,7 +59,6 @@ const MALFORMED_SECRETS_KEY = 'SETTINGS_ENC_KEY must be 32 bytes, given as 64 he
 
 const LOAD_PROBLEMS = 'loadProblems';
 
-
 export function loadConfig(source, { envFile = source === undefined } = {}) {
   const base = source ?? process.env;
   const withFile = envFile && base.FLUSHED_SKIP_ENV_FILE !== '1';

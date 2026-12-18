@@ -36,7 +36,6 @@ const EXPLANATIONS_CODEC = Object.freeze({
   toForm: (body) => ({ text: null, fields: explanationsToFields(body) }),
 });
 
-
 export function blockCodec(block) {
   if (block === EXPLANATIONS_BLOCK) return EXPLANATIONS_CODEC;
   if (isPromptBlock(block)) return PROMPT_CODEC;

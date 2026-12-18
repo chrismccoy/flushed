@@ -61,8 +61,7 @@ export function initPhotoPicker(container, { onChange = () => {}, requireInput =
         transfer.items.add(next);
         input.files = transfer.files;
         copied = input.files?.length === 1;
-      } catch {
-      }
+      } catch {}
       if (requireInput && !copied) {
         clearFile();
         showError(noPhotoMessage);

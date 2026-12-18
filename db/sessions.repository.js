@@ -1,7 +1,6 @@
 import { hashToken, newToken } from '../lib/tokens.js';
 import { nowIso, systemNow, toIso } from '../lib/time.js';
 
-
 export function createSessionsRepository(db, { now = systemNow } = {}) {
   const insertStmt = db.prepare('INSERT INTO sessions (token, user_id, csrf_token, expires_at) VALUES (?, ?, ?, ?)');
   const findStmt = db.prepare('SELECT * FROM sessions WHERE token = ? AND expires_at > ?');
@@ -21,4 +20,3 @@ export function createSessionsRepository(db, { now = systemNow } = {}) {
     sweep: () => sweepStmt.run(nowIso(now)).changes,
   };
 }
-

@@ -53,7 +53,6 @@ export const REVIEW_NOTES_WRONG = [
   'Model read the container color.',
 ];
 
-
 export const PROMPT_STEPS = {
   prompt_shared: [
     {
@@ -185,7 +184,6 @@ export const PROMPT_STEPS = {
     { add: 'Keep color_description to one plain sentence.', message: 'Shorter color descriptions' },
   ],
 };
-
 
 export const EXPLANATION_STEPS = [
   { note: 'Photos taken in daylight are easiest to compare.', message: 'Add daylight tip to the general note' },

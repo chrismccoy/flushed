@@ -37,10 +37,6 @@ export function truncateIp(ip) {
   return `${kept.map((group) => group.toString(16)).join(':')}::`;
 }
 
-
-
-
-
 export function createSharesRepository(db, { now = systemNow } = {}) {
   const insertStmt = db.prepare(
     'INSERT INTO result_shares (analysis_id, token_hash, nonce, created_at) VALUES (?, ?, ?, ?)',
@@ -140,4 +136,3 @@ export function createSharesRepository(db, { now = systemNow } = {}) {
     },
   };
 }
-

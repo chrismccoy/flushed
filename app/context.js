@@ -38,7 +38,6 @@ function randomSecret(logger) {
   return randomBytes(32).toString('hex');
 }
 
-
 export function createAppContext({
   config,
   db,

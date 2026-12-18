@@ -7,10 +7,6 @@ import { SETTING_KEYS, blockOverrideKey, storedItemsPerPage, storedModel } from 
 
 const DECRYPT_WARNING = 'Stored API key could not be decrypted; using .env key.';
 
-
-
-
-
 export function createEffectiveConfigService({ settings, versionsService, config, logger }) {
   function resolveBlock(name, values) {
     const admin = values[blockOverrideKey(name)] === true ? versionsService.latest(name) : null;

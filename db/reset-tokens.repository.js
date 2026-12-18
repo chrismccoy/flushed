@@ -1,7 +1,6 @@
 import { hashToken } from '../lib/tokens.js';
 import { nowIso, systemNow } from '../lib/time.js';
 
-
 export function createResetTokensRepository(db, { now = systemNow } = {}) {
   const insertStmt = db.prepare(
     'INSERT INTO reset_tokens (user_id, token_hash, created_by, created_at, expires_at) VALUES (?, ?, ?, ?, ?)',
@@ -20,4 +19,3 @@ export function createResetTokensRepository(db, { now = systemNow } = {}) {
     markUsed: (id) => markUsedStmt.run(nowIso(now), id).changes === 1,
   };
 }
-

@@ -64,7 +64,7 @@ test('the active nav link uses the path seen by the middleware, even if a mounte
   const req = { user: { id: 1, role: 'admin' }, path: '/admin/prompts' };
   const { res } = fakeResponse();
   middleware(req, res, () => {});
-  req.path = '/prompts'; 
+  req.path = '/prompts';
   const active = res.locals.nav.flatMap((group) => group.links).filter((link) => link.on);
   assert.deepEqual(
     active.map((link) => link.href),

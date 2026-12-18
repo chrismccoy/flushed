@@ -84,7 +84,7 @@ test('the Trash page lists own trashed results with dates, actions and confirm l
   const s = await app.signedIn();
   const urine = insertAnalysis(app, s.user.id, { classification: 'dark_yellow' });
   const stool = insertAnalysis(app, s.user.id, { sampleType: 'stool', classification: 'dark_brown' });
-  insertAnalysis(app, s.user.id); 
+  insertAnalysis(app, s.user.id);
   app.context.analyses.trashOwned(urine, s.user.id, new Date('2026-10-20T08:30:00.000Z'));
   app.context.analyses.trashOwned(stool, s.user.id, new Date('2026-10-25T09:15:00.000Z'));
   const created = app.context.analyses.byIdIncludingTrashed(urine).created_at;

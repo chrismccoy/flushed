@@ -135,7 +135,7 @@ test('POST /account/password without _csrf is 403 and changes nothing', async ()
     cookie,
   });
   assert.equal(res.status, 403);
-  await app.login(user.email); 
+  await app.login(user.email);
 });
 
 test('POST /account/password changes the password, ends other sessions, keeps this browser signed in', async () => {
@@ -183,7 +183,7 @@ test('POST /account/password with a wrong current or short new password shows th
   });
   assert.equal(short.status, 400);
   assert.match(await short.text(), /Password must be at least 10 characters\./);
-  await app.login(user.email); 
+  await app.login(user.email);
 });
 
 test('a signed-in non-admin gets 404 for /admin, the same page as any unknown path', async () => {

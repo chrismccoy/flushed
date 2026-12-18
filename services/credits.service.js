@@ -3,7 +3,6 @@ import { boundedText, wholeNumberOrBlank } from '../lib/params.js';
 import { ValidationError } from '../lib/errors.js';
 import { MAX_CREDIT_AMOUNT, MAX_CREDIT_NOTE } from '../domain/credits.js';
 
-
 export function createCreditsService({ credits }) {
   function adjust({ userId, action, amount, note, actorId }) {
     const kind = String(action ?? '');

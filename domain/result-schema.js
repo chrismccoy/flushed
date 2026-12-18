@@ -10,7 +10,6 @@ import {
   LOW_CONFIDENCE,
 } from './categories.js';
 
-
 export const MAX_DESCRIPTION = 300;
 export const MAX_LIMITING_FACTORS = 10;
 export const MAX_FACTOR_LENGTH = 160;

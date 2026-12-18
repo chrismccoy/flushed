@@ -3,13 +3,11 @@ import { RESET_HOURS } from '../../domain/limits.js';
 
 const DEFAULT_TRASH_DAYS = loadConfig({}).trash.retentionDays;
 
-
 export const SECTIONS = Object.freeze({
   public: { heading: 'Signing in', intro: 'What someone sees before they have a session.' },
   user: { heading: 'Using the app', intro: 'A regular user analyzing photos and keeping their history.' },
   admin: { heading: 'The admin', intro: 'Users, credits, invites, prompts, settings and evaluation.' },
 });
-
 
 export const CAPTIONS = Object.freeze({
   login: {

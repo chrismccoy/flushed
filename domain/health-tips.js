@@ -273,7 +273,6 @@ const STOOL = deepFreeze({
 
 const BANKS = deepFreeze({ urine: URINE, stool: STOOL });
 
-
 export function getHealthTips(sampleType, classification) {
   const bank = Object.hasOwn(BANKS, sampleType) ? BANKS[sampleType] : null;
   if (!bank) throw new Error('Unsupported sample type for health tips.');

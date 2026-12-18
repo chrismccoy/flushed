@@ -12,7 +12,6 @@ export function listPage(req, effectiveConfigService, { path, params, fetch }) {
   });
 }
 
-
 export function toListRow(row, { sharedIds } = {}) {
   const listed = { ...toResultView(row), when: formatUtc(row.created_at) };
   return sharedIds ? { ...listed, shared: sharedIds.has(row.id) } : listed;

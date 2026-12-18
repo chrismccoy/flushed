@@ -64,7 +64,6 @@ const RESULT_HOURS = Object.freeze({ first: 8, count: 12 });
 
 const RANDOM_SEED = 20261028;
 
-
 function createRandom(seed) {
   let state = seed;
   function rand() {
@@ -103,7 +102,6 @@ function pickConfidence(random, quality, inconclusive) {
   return random.pick(['moderate', 'low']);
 }
 
-
 const canPay = (person) => !person.disabled && canAfford(person.balance);
 
 function openUnseededDatabase(config) {
@@ -123,7 +121,6 @@ async function backUp(db, databasePath) {
   return backupPath;
 }
 
-
 function createStoryClock(db) {
   const start = Date.now() - SPAN_DAYS * MS_PER_DAY;
   let clock = new Date(start);
@@ -142,7 +139,6 @@ function createStoryClock(db) {
     backdateLedgerSince: (lastId) => ledgerStmt.run(clock.toISOString(), lastId),
   };
 }
-
 
 function seedUsers({ ctx, admin, clock }, passwordHash) {
   return DEMO_USERS.map((spec, i) => {
@@ -164,7 +160,6 @@ function seedUsers({ ctx, admin, clock }, passwordHash) {
 function editDay(block, i, n) {
   return FIRST_EDIT_DAY + EDIT_DAY_OFFSETS[block] + (i * EDIT_DAYS) / n;
 }
-
 
 function createVersionRecorder({ ctx, admin, clock, random }) {
   const bodies = new Map(BLOCKS.map((block) => [block, new Map([[0, codeDefault(block).body]])]));
@@ -254,7 +249,6 @@ function seedVersions(story) {
   return recorder.effective;
 }
 
-
 function planTimeline(random) {
   const plan = [
     ...categoryList(random, 'urine', URINE_RESULTS).map((c) => ({ sampleType: 'urine', classification: c })),
@@ -275,7 +269,6 @@ function chooseOwner(random, people, forAdmin) {
   const payers = people.filter(canPay);
   return payers.length === 0 ? null : random.pick(payers);
 }
-
 
 function openCharge({ ctx, clock }, { owner, userId, sampleType, source }) {
   let jobId = null;
@@ -317,7 +310,6 @@ function drawResult(random, sampleType, classification) {
     limiting_factors: quality === 'good' ? [] : [pick(LIMITING_FACTORS)],
   };
 }
-
 
 function seedResults({ ctx, admin, clock, random }, { people, effective }) {
   const saved = [];

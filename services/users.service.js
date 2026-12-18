@@ -6,7 +6,6 @@ import { OWN_ACCOUNT } from '../domain/accounts.js';
 
 const LAST_ADMIN = 'At least one admin must remain.';
 
-
 export function createUsersService({ db, users, sessions, invites, queueService, envAdminEmail = null }) {
   const find = (id) => {
     const user = users.byId(id);

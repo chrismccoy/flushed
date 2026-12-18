@@ -1,6 +1,5 @@
 import { nowIso, systemNow } from '../lib/time.js';
 
-
 export function createVersionsRepository(db, { now = systemNow } = {}) {
   const maxStmt = db.prepare('SELECT COALESCE(MAX(version), 0) AS v FROM content_versions WHERE block = ?');
   const insertStmt = db.prepare(
@@ -26,4 +25,3 @@ export function createVersionsRepository(db, { now = systemNow } = {}) {
     forBlock: (block) => listStmt.all(block),
   };
 }
-

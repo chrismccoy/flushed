@@ -51,7 +51,6 @@ function hydrate(row) {
   };
 }
 
-
 export function createAnalysesRepository(db, { now = systemNow } = {}) {
   const shapes = new Map();
   const prepared = (sql) => {
@@ -193,4 +192,3 @@ export function createAnalysesRepository(db, { now = systemNow } = {}) {
     },
   };
 }
-

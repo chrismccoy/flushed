@@ -6,7 +6,6 @@ import { MS_PER_HOUR, isoAfter, nowIso, systemNow } from '../lib/time.js';
 import { createLinkLookup } from '../domain/links.js';
 import { RESET_HOURS } from '../domain/limits.js';
 
-
 export function createResetService({ db, resetTokens, authService, users, envAdminEmail = null, now = systemNow }) {
   const isEnvAdminId = (userId) => Boolean(envAdminEmail) && isEnvAdmin(envAdminEmail, users.byId(userId));
 

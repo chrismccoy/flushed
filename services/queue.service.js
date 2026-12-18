@@ -5,8 +5,6 @@ const RESTART_MESSAGE = 'Interrupted by restart.';
 const RESTART_REFUNDED_MESSAGE = 'Interrupted by restart; credit refunded.';
 const CANCELLED_MESSAGE = 'Cancelled because the account is no longer active.';
 
-
-
 export function createQueueService({ db, analysisService, jobs, users, credits, config, logger }) {
   const { maxTotal, maxPerUser, concurrency } = config.queue;
   const jobPayloads = new Map();

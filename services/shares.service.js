@@ -4,9 +4,6 @@ import { isPreviewBot, newNonce, shareToken } from '../domain/share-links.js';
 import { hashToken } from '../lib/tokens.js';
 import { NotFoundError, SharingOffError } from '../lib/errors.js';
 
-
-
-
 export function createSharesService({ shares, resultsService, settingsService, secret }) {
   function tokenOf(row) {
     if (!row.nonce) return null;

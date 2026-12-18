@@ -21,7 +21,6 @@ function resultTiles(row) {
   ];
 }
 
-
 export function toResultView(row) {
   const explanations = row.possible_explanations ?? {};
   return {

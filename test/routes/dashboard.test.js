@@ -293,4 +293,3 @@ test('job ids must be strict positive integers', async () => {
     assert.equal((await app.get(s, `/dashboard/jobs/${bad}`)).res.status, 404, bad);
   }
 });
-

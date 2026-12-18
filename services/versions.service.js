@@ -5,8 +5,6 @@ import { codeDefault, isBlock } from '../domain/blocks.js';
 import { blockCodec, validateBlockBody } from '../domain/block-codec.js';
 import { MAX_VERSION_MESSAGE } from '../domain/limits.js';
 
-
-
 export function createVersionsService({ versions }) {
   function requireBlock(block) {
     if (!isBlock(block)) throw new NotFoundError('Unknown block.');

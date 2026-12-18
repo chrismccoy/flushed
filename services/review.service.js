@@ -2,7 +2,6 @@ import { delegateMethods } from '../lib/delegate.js';
 import { validateReview } from '../domain/review.js';
 import { NotFoundError } from '../lib/errors.js';
 
-
 export function createReviewService({ analyses }) {
   function review(id, input) {
     const row = analyses.byId(id);

@@ -38,4 +38,3 @@ export function createSettingsRepository(db, { now = systemNow } = {}) {
     },
   };
 }
-

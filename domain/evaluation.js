@@ -1,6 +1,5 @@
 import { INCONCLUSIVE, categoriesFor } from './categories.js';
 
-
 export function metricsFor(sampleType, rows, labels = categoriesFor(sampleType)) {
   if (labels.length === 0) throw new Error(`No labels for sample type: ${sampleType}`);
   const labeled = rows.filter((row) => row.reference_label !== null);

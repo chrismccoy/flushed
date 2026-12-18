@@ -2,8 +2,6 @@ import { buildInstructions } from '../domain/instructions.js';
 import { buildAnalysisRow } from '../domain/analysis-row.js';
 import { isAdmin } from '../domain/roles.js';
 
-
-
 export function createAnalysisService({ db, credits, effectiveConfigService, visionService, analyses, logger }) {
   const saveAndSettle = db.transaction((row, reservation, onSave) => {
     const id = analyses.insert(row);
@@ -46,8 +44,7 @@ export function createAnalysisService({ db, credits, effectiveConfigService, vis
       const id = saveAndSettle(row, reservation, onSave);
       try {
         logger?.info?.('analysis saved', { analysisId: id, sampleType, source });
-      } catch {
-      }
+      } catch {}
       return analyses.byId(id);
     },
 

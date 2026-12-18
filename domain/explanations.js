@@ -3,8 +3,6 @@ import { SAMPLE_TYPES, CATEGORIES } from './categories.js';
 export const FIXED_DISCLAIMER =
   "An image cannot determine the cause of a sample's appearance. Lighting, camera settings, containers, and other factors can change what is visible. This is general information, not a diagnosis. If you are concerned about a change, seek advice from a healthcare professional.";
 
-
-
 export function pickExplanations(body, sampleType, classification) {
   return {
     source: 'static_general_education',

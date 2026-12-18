@@ -6,7 +6,6 @@ import { boundedText } from '../lib/params.js';
 import { assertNotEnvAdmin } from '../domain/env-admin.js';
 import { MAX_DISPLAY_NAME, MIN_PASSWORD_LENGTH } from '../domain/limits.js';
 
-
 export function applyPasswordHash({ users, sessions }, userId, passwordHash) {
   users.setPassword(userId, passwordHash);
   sessions.removeForUser(userId);
